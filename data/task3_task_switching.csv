@@ -1,0 +1,4401 @@
+id,difficulty,n_trials,switch_every,op_a,op_b,is_switch_trial,active_rule,prompt,answer
+task_switch_1_0,1,8,3,QIPT,MULF,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: blue large hexagon → blue
+Trial 2 [QIPT]: purple small pentagon → purple
+Trial 3 [QIPT]: yellow large oval → yellow
+Trial 4 [MULF]: yellow large square → large
+Trial 5 [MULF]: orange large circle → large
+Trial 6 [MULF]: white large diamond → large
+Trial 7 [QIPT]: blue large square → blue
+
+Now answer:
+Trial 8 [QIPT]: yellow small circle → ?
+
+Respond with the single answer word only.",yellow
+task_switch_1_1,1,8,3,SNOX,VELO,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: green small square → green
+Trial 2 [SNOX]: yellow small diamond → yellow
+Trial 3 [SNOX]: orange small circle → orange
+Trial 4 [VELO]: purple small triangle → small
+Trial 5 [VELO]: purple small square → small
+Trial 6 [VELO]: red small circle → small
+Trial 7 [SNOX]: orange small pentagon → orange
+
+Now answer:
+Trial 8 [SNOX]: red small star → ?
+
+Respond with the single answer word only.",red
+task_switch_1_2,1,8,3,ZARN,VELO,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: white small square → white
+Trial 2 [ZARN]: black large pentagon → black
+Trial 3 [ZARN]: blue large diamond → blue
+Trial 4 [VELO]: red large oval → large
+Trial 5 [VELO]: red small oval → small
+Trial 6 [VELO]: white large square → large
+Trial 7 [ZARN]: black large square → black
+
+Now answer:
+Trial 8 [ZARN]: blue large triangle → ?
+
+Respond with the single answer word only.",blue
+task_switch_1_3,1,8,3,VELO,PRAX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: purple large hexagon → purple
+Trial 2 [VELO]: purple large hexagon → purple
+Trial 3 [VELO]: blue small diamond → blue
+Trial 4 [PRAX]: white large diamond → large
+Trial 5 [PRAX]: white large oval → large
+Trial 6 [PRAX]: white large square → large
+Trial 7 [VELO]: orange large pentagon → orange
+
+Now answer:
+Trial 8 [VELO]: purple large triangle → ?
+
+Respond with the single answer word only.",purple
+task_switch_1_4,1,8,3,PRAX,ZARN,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: blue small square → blue
+Trial 2 [PRAX]: white small pentagon → white
+Trial 3 [PRAX]: green small pentagon → green
+Trial 4 [ZARN]: blue large pentagon → large
+Trial 5 [ZARN]: white small star → small
+Trial 6 [ZARN]: purple large square → large
+Trial 7 [PRAX]: yellow small oval → yellow
+
+Now answer:
+Trial 8 [PRAX]: yellow small pentagon → ?
+
+Respond with the single answer word only.",yellow
+task_switch_1_5,1,8,3,SNOX,ZARN,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: purple small hexagon → purple
+Trial 2 [SNOX]: red large circle → red
+Trial 3 [SNOX]: green large star → green
+Trial 4 [ZARN]: orange large circle → large
+Trial 5 [ZARN]: green small hexagon → small
+Trial 6 [ZARN]: blue small circle → small
+Trial 7 [SNOX]: blue small hexagon → blue
+
+Now answer:
+Trial 8 [SNOX]: white large pentagon → ?
+
+Respond with the single answer word only.",white
+task_switch_1_6,1,8,3,QIPT,PRAX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: purple large square → purple
+Trial 2 [QIPT]: red small triangle → red
+Trial 3 [QIPT]: red small star → red
+Trial 4 [PRAX]: black large oval → large
+Trial 5 [PRAX]: black large star → large
+Trial 6 [PRAX]: yellow small pentagon → small
+Trial 7 [QIPT]: white small star → white
+
+Now answer:
+Trial 8 [QIPT]: black large circle → ?
+
+Respond with the single answer word only.",black
+task_switch_1_7,1,8,3,MULF,PRAX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: red small diamond → red
+Trial 2 [MULF]: purple small triangle → purple
+Trial 3 [MULF]: purple large pentagon → purple
+Trial 4 [PRAX]: blue small oval → small
+Trial 5 [PRAX]: white small triangle → small
+Trial 6 [PRAX]: white small pentagon → small
+Trial 7 [MULF]: blue large circle → blue
+
+Now answer:
+Trial 8 [MULF]: white small oval → ?
+
+Respond with the single answer word only.",white
+task_switch_1_8,1,8,3,VELO,TIGL,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: orange large hexagon → orange
+Trial 2 [VELO]: white large square → white
+Trial 3 [VELO]: white small pentagon → white
+Trial 4 [TIGL]: green large pentagon → large
+Trial 5 [TIGL]: blue large square → large
+Trial 6 [TIGL]: yellow large hexagon → large
+Trial 7 [VELO]: blue large star → blue
+
+Now answer:
+Trial 8 [VELO]: orange small pentagon → ?
+
+Respond with the single answer word only.",orange
+task_switch_1_9,1,8,3,QIPT,ZARN,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: blue small pentagon → blue
+Trial 2 [QIPT]: orange small diamond → orange
+Trial 3 [QIPT]: blue small star → blue
+Trial 4 [ZARN]: yellow small triangle → small
+Trial 5 [ZARN]: blue small oval → small
+Trial 6 [ZARN]: black large pentagon → large
+Trial 7 [QIPT]: orange small oval → orange
+
+Now answer:
+Trial 8 [QIPT]: blue large oval → ?
+
+Respond with the single answer word only.",blue
+task_switch_1_10,1,8,3,DREV,TIGL,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: purple small pentagon → purple
+Trial 2 [DREV]: blue large oval → blue
+Trial 3 [DREV]: black small circle → black
+Trial 4 [TIGL]: orange large square → large
+Trial 5 [TIGL]: blue large oval → large
+Trial 6 [TIGL]: red large diamond → large
+Trial 7 [DREV]: orange large triangle → orange
+
+Now answer:
+Trial 8 [DREV]: red large square → ?
+
+Respond with the single answer word only.",red
+task_switch_1_11,1,8,3,SNOX,PRAX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: blue small circle → blue
+Trial 2 [SNOX]: yellow large oval → yellow
+Trial 3 [SNOX]: green large pentagon → green
+Trial 4 [PRAX]: purple large hexagon → large
+Trial 5 [PRAX]: orange small pentagon → small
+Trial 6 [PRAX]: blue large square → large
+Trial 7 [SNOX]: white large star → white
+
+Now answer:
+Trial 8 [SNOX]: green large square → ?
+
+Respond with the single answer word only.",green
+task_switch_1_12,1,8,3,QIPT,PRAX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: purple large triangle → purple
+Trial 2 [QIPT]: blue large hexagon → blue
+Trial 3 [QIPT]: orange small square → orange
+Trial 4 [PRAX]: white large circle → large
+Trial 5 [PRAX]: orange large triangle → large
+Trial 6 [PRAX]: yellow large oval → large
+Trial 7 [QIPT]: yellow small triangle → yellow
+
+Now answer:
+Trial 8 [QIPT]: green small star → ?
+
+Respond with the single answer word only.",green
+task_switch_1_13,1,8,3,VELO,DREV,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: red large triangle → red
+Trial 2 [VELO]: white small triangle → white
+Trial 3 [VELO]: green small oval → green
+Trial 4 [DREV]: red large pentagon → large
+Trial 5 [DREV]: yellow large star → large
+Trial 6 [DREV]: black small diamond → small
+Trial 7 [VELO]: purple large diamond → purple
+
+Now answer:
+Trial 8 [VELO]: orange large oval → ?
+
+Respond with the single answer word only.",orange
+task_switch_1_14,1,8,3,DREV,TIGL,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: white large triangle → white
+Trial 2 [DREV]: yellow small star → yellow
+Trial 3 [DREV]: red large pentagon → red
+Trial 4 [TIGL]: blue small star → small
+Trial 5 [TIGL]: blue small star → small
+Trial 6 [TIGL]: black small hexagon → small
+Trial 7 [DREV]: blue small oval → blue
+
+Now answer:
+Trial 8 [DREV]: orange small hexagon → ?
+
+Respond with the single answer word only.",orange
+task_switch_1_15,1,8,3,ZARN,MULF,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: orange small hexagon → orange
+Trial 2 [ZARN]: blue large diamond → blue
+Trial 3 [ZARN]: red large square → red
+Trial 4 [MULF]: orange small triangle → small
+Trial 5 [MULF]: red large oval → large
+Trial 6 [MULF]: green large oval → large
+Trial 7 [ZARN]: red small circle → red
+
+Now answer:
+Trial 8 [ZARN]: purple small triangle → ?
+
+Respond with the single answer word only.",purple
+task_switch_1_16,1,8,3,TIGL,ZARN,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: purple small star → purple
+Trial 2 [TIGL]: blue small diamond → blue
+Trial 3 [TIGL]: white large square → white
+Trial 4 [ZARN]: blue large circle → large
+Trial 5 [ZARN]: yellow small star → small
+Trial 6 [ZARN]: white small pentagon → small
+Trial 7 [TIGL]: yellow large triangle → yellow
+
+Now answer:
+Trial 8 [TIGL]: blue large square → ?
+
+Respond with the single answer word only.",blue
+task_switch_1_17,1,8,3,ZARN,MULF,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: black small hexagon → black
+Trial 2 [ZARN]: orange large circle → orange
+Trial 3 [ZARN]: orange small pentagon → orange
+Trial 4 [MULF]: yellow small pentagon → small
+Trial 5 [MULF]: green small pentagon → small
+Trial 6 [MULF]: orange small oval → small
+Trial 7 [ZARN]: black small triangle → black
+
+Now answer:
+Trial 8 [ZARN]: blue large circle → ?
+
+Respond with the single answer word only.",blue
+task_switch_1_18,1,8,3,DREV,VELO,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: red small circle → red
+Trial 2 [DREV]: orange large hexagon → orange
+Trial 3 [DREV]: black large circle → black
+Trial 4 [VELO]: yellow large pentagon → large
+Trial 5 [VELO]: red large star → large
+Trial 6 [VELO]: blue large hexagon → large
+Trial 7 [DREV]: white large hexagon → white
+
+Now answer:
+Trial 8 [DREV]: orange small oval → ?
+
+Respond with the single answer word only.",orange
+task_switch_1_19,1,8,3,PRAX,QIPT,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: purple small hexagon → purple
+Trial 2 [PRAX]: blue large triangle → blue
+Trial 3 [PRAX]: purple large square → purple
+Trial 4 [QIPT]: blue large star → large
+Trial 5 [QIPT]: purple large hexagon → large
+Trial 6 [QIPT]: green large pentagon → large
+Trial 7 [PRAX]: black small pentagon → black
+
+Now answer:
+Trial 8 [PRAX]: white large circle → ?
+
+Respond with the single answer word only.",white
+task_switch_1_20,1,8,3,VELO,SNOX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: white large triangle → white
+Trial 2 [VELO]: red small oval → red
+Trial 3 [VELO]: red small square → red
+Trial 4 [SNOX]: yellow large pentagon → large
+Trial 5 [SNOX]: white small triangle → small
+Trial 6 [SNOX]: black large pentagon → large
+Trial 7 [VELO]: black small triangle → black
+
+Now answer:
+Trial 8 [VELO]: orange large pentagon → ?
+
+Respond with the single answer word only.",orange
+task_switch_1_21,1,8,3,DREV,VELO,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: blue small triangle → blue
+Trial 2 [DREV]: black large square → black
+Trial 3 [DREV]: purple large oval → purple
+Trial 4 [VELO]: yellow large oval → large
+Trial 5 [VELO]: yellow small triangle → small
+Trial 6 [VELO]: blue large triangle → large
+Trial 7 [DREV]: black small pentagon → black
+
+Now answer:
+Trial 8 [DREV]: orange small star → ?
+
+Respond with the single answer word only.",orange
+task_switch_1_22,1,8,3,DREV,TIGL,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: green small pentagon → green
+Trial 2 [DREV]: yellow small diamond → yellow
+Trial 3 [DREV]: green small oval → green
+Trial 4 [TIGL]: red large pentagon → large
+Trial 5 [TIGL]: black small square → small
+Trial 6 [TIGL]: blue large hexagon → large
+Trial 7 [DREV]: black large hexagon → black
+
+Now answer:
+Trial 8 [DREV]: blue small pentagon → ?
+
+Respond with the single answer word only.",blue
+task_switch_1_23,1,8,3,VELO,MULF,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: black large triangle → black
+Trial 2 [VELO]: green small hexagon → green
+Trial 3 [VELO]: red small triangle → red
+Trial 4 [MULF]: purple small triangle → small
+Trial 5 [MULF]: orange small pentagon → small
+Trial 6 [MULF]: purple small star → small
+Trial 7 [VELO]: yellow large triangle → yellow
+
+Now answer:
+Trial 8 [VELO]: purple small triangle → ?
+
+Respond with the single answer word only.",purple
+task_switch_1_24,1,8,3,QIPT,VELO,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: orange small circle → orange
+Trial 2 [QIPT]: blue small star → blue
+Trial 3 [QIPT]: yellow large circle → yellow
+Trial 4 [VELO]: black large star → large
+Trial 5 [VELO]: black small hexagon → small
+Trial 6 [VELO]: purple large square → large
+Trial 7 [QIPT]: red small oval → red
+
+Now answer:
+Trial 8 [QIPT]: white large oval → ?
+
+Respond with the single answer word only.",white
+task_switch_1_25,1,8,3,MULF,QIPT,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: green large pentagon → green
+Trial 2 [MULF]: orange large triangle → orange
+Trial 3 [MULF]: orange small pentagon → orange
+Trial 4 [QIPT]: yellow large square → large
+Trial 5 [QIPT]: purple large diamond → large
+Trial 6 [QIPT]: green small circle → small
+Trial 7 [MULF]: purple large hexagon → purple
+
+Now answer:
+Trial 8 [MULF]: yellow small pentagon → ?
+
+Respond with the single answer word only.",yellow
+task_switch_1_26,1,8,3,SNOX,VELO,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: green large oval → green
+Trial 2 [SNOX]: black large oval → black
+Trial 3 [SNOX]: red small hexagon → red
+Trial 4 [VELO]: black small diamond → small
+Trial 5 [VELO]: orange small circle → small
+Trial 6 [VELO]: purple large oval → large
+Trial 7 [SNOX]: purple small square → purple
+
+Now answer:
+Trial 8 [SNOX]: white small star → ?
+
+Respond with the single answer word only.",white
+task_switch_1_27,1,8,3,SNOX,TIGL,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: white large circle → white
+Trial 2 [SNOX]: white small diamond → white
+Trial 3 [SNOX]: orange large square → orange
+Trial 4 [TIGL]: white large star → large
+Trial 5 [TIGL]: blue small square → small
+Trial 6 [TIGL]: white large pentagon → large
+Trial 7 [SNOX]: orange small diamond → orange
+
+Now answer:
+Trial 8 [SNOX]: white small circle → ?
+
+Respond with the single answer word only.",white
+task_switch_1_28,1,8,3,ZARN,VELO,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: orange large oval → orange
+Trial 2 [ZARN]: green small pentagon → green
+Trial 3 [ZARN]: orange small hexagon → orange
+Trial 4 [VELO]: purple large oval → large
+Trial 5 [VELO]: purple large circle → large
+Trial 6 [VELO]: orange large square → large
+Trial 7 [ZARN]: white large circle → white
+
+Now answer:
+Trial 8 [ZARN]: black large diamond → ?
+
+Respond with the single answer word only.",black
+task_switch_1_29,1,8,3,ZARN,DREV,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: black small hexagon → black
+Trial 2 [ZARN]: green small circle → green
+Trial 3 [ZARN]: blue small circle → blue
+Trial 4 [DREV]: black large hexagon → large
+Trial 5 [DREV]: green large diamond → large
+Trial 6 [DREV]: white large circle → large
+Trial 7 [ZARN]: green small pentagon → green
+
+Now answer:
+Trial 8 [ZARN]: black large pentagon → ?
+
+Respond with the single answer word only.",black
+task_switch_1_30,1,8,3,QIPT,MULF,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: orange large star → orange
+Trial 2 [QIPT]: black small diamond → black
+Trial 3 [QIPT]: purple large diamond → purple
+Trial 4 [MULF]: purple large diamond → large
+Trial 5 [MULF]: black large oval → large
+Trial 6 [MULF]: orange large star → large
+Trial 7 [QIPT]: blue large hexagon → blue
+
+Now answer:
+Trial 8 [QIPT]: orange small star → ?
+
+Respond with the single answer word only.",orange
+task_switch_1_31,1,8,3,ZARN,QIPT,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: blue large oval → blue
+Trial 2 [ZARN]: purple large diamond → purple
+Trial 3 [ZARN]: yellow large star → yellow
+Trial 4 [QIPT]: green small diamond → small
+Trial 5 [QIPT]: yellow small diamond → small
+Trial 6 [QIPT]: yellow small square → small
+Trial 7 [ZARN]: white large oval → white
+
+Now answer:
+Trial 8 [ZARN]: blue small circle → ?
+
+Respond with the single answer word only.",blue
+task_switch_1_32,1,8,3,QIPT,MULF,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: black large diamond → black
+Trial 2 [QIPT]: purple large star → purple
+Trial 3 [QIPT]: red small diamond → red
+Trial 4 [MULF]: red small hexagon → small
+Trial 5 [MULF]: green small hexagon → small
+Trial 6 [MULF]: black small star → small
+Trial 7 [QIPT]: red small star → red
+
+Now answer:
+Trial 8 [QIPT]: blue large star → ?
+
+Respond with the single answer word only.",blue
+task_switch_1_33,1,8,3,PRAX,SNOX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: black small oval → black
+Trial 2 [PRAX]: purple small square → purple
+Trial 3 [PRAX]: orange small oval → orange
+Trial 4 [SNOX]: purple small circle → small
+Trial 5 [SNOX]: orange large diamond → large
+Trial 6 [SNOX]: green large hexagon → large
+Trial 7 [PRAX]: orange small hexagon → orange
+
+Now answer:
+Trial 8 [PRAX]: blue small triangle → ?
+
+Respond with the single answer word only.",blue
+task_switch_1_34,1,8,3,PRAX,QIPT,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: yellow small star → yellow
+Trial 2 [PRAX]: white small oval → white
+Trial 3 [PRAX]: purple large star → purple
+Trial 4 [QIPT]: red large pentagon → large
+Trial 5 [QIPT]: yellow small square → small
+Trial 6 [QIPT]: black large triangle → large
+Trial 7 [PRAX]: white large square → white
+
+Now answer:
+Trial 8 [PRAX]: purple large diamond → ?
+
+Respond with the single answer word only.",purple
+task_switch_1_35,1,8,3,MULF,VELO,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: black small oval → black
+Trial 2 [MULF]: orange large oval → orange
+Trial 3 [MULF]: yellow small square → yellow
+Trial 4 [VELO]: black large square → large
+Trial 5 [VELO]: blue small diamond → small
+Trial 6 [VELO]: green small pentagon → small
+Trial 7 [MULF]: black small diamond → black
+
+Now answer:
+Trial 8 [MULF]: black small oval → ?
+
+Respond with the single answer word only.",black
+task_switch_1_36,1,8,3,ZARN,MULF,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: green large oval → green
+Trial 2 [ZARN]: red large star → red
+Trial 3 [ZARN]: red large star → red
+Trial 4 [MULF]: red small square → small
+Trial 5 [MULF]: red large pentagon → large
+Trial 6 [MULF]: blue small square → small
+Trial 7 [ZARN]: black small star → black
+
+Now answer:
+Trial 8 [ZARN]: white small triangle → ?
+
+Respond with the single answer word only.",white
+task_switch_1_37,1,8,3,TIGL,QIPT,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: white large hexagon → white
+Trial 2 [TIGL]: white small triangle → white
+Trial 3 [TIGL]: orange small triangle → orange
+Trial 4 [QIPT]: white small diamond → small
+Trial 5 [QIPT]: red small star → small
+Trial 6 [QIPT]: black large hexagon → large
+Trial 7 [TIGL]: yellow small oval → yellow
+
+Now answer:
+Trial 8 [TIGL]: orange small star → ?
+
+Respond with the single answer word only.",orange
+task_switch_1_38,1,8,3,MULF,SNOX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: blue small hexagon → blue
+Trial 2 [MULF]: red small diamond → red
+Trial 3 [MULF]: blue small circle → blue
+Trial 4 [SNOX]: black small diamond → small
+Trial 5 [SNOX]: red large oval → large
+Trial 6 [SNOX]: yellow small circle → small
+Trial 7 [MULF]: green large diamond → green
+
+Now answer:
+Trial 8 [MULF]: orange large diamond → ?
+
+Respond with the single answer word only.",orange
+task_switch_1_39,1,8,3,DREV,VELO,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: yellow large star → yellow
+Trial 2 [DREV]: purple small triangle → purple
+Trial 3 [DREV]: white large circle → white
+Trial 4 [VELO]: orange large pentagon → large
+Trial 5 [VELO]: white large triangle → large
+Trial 6 [VELO]: purple large triangle → large
+Trial 7 [DREV]: black small diamond → black
+
+Now answer:
+Trial 8 [DREV]: purple small oval → ?
+
+Respond with the single answer word only.",purple
+task_switch_2_0,2,10,2,ZARN,DREV,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: white large triangle → white
+Trial 2 [ZARN]: white small star → white
+Trial 3 [DREV]: yellow large square → large
+Trial 4 [DREV]: black large square → large
+Trial 5 [ZARN]: yellow small star → yellow
+Trial 6 [ZARN]: white small square → white
+Trial 7 [DREV]: yellow small oval → small
+Trial 8 [DREV]: yellow large star → large
+Trial 9 [ZARN]: red small diamond → red
+
+Now answer:
+Trial 10 [ZARN]: blue large diamond → ?
+
+Respond with the single answer word only.",blue
+task_switch_2_1,2,10,2,MULF,PRAX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: yellow large star → yellow
+Trial 2 [MULF]: white large pentagon → white
+Trial 3 [PRAX]: purple large pentagon → large
+Trial 4 [PRAX]: black large square → large
+Trial 5 [MULF]: black large diamond → black
+Trial 6 [MULF]: orange large hexagon → orange
+Trial 7 [PRAX]: red small triangle → small
+Trial 8 [PRAX]: red large hexagon → large
+Trial 9 [MULF]: purple small diamond → purple
+
+Now answer:
+Trial 10 [MULF]: orange small hexagon → ?
+
+Respond with the single answer word only.",orange
+task_switch_2_2,2,10,2,MULF,PRAX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: orange large oval → orange
+Trial 2 [MULF]: black large triangle → black
+Trial 3 [PRAX]: orange small triangle → small
+Trial 4 [PRAX]: black small circle → small
+Trial 5 [MULF]: red small circle → red
+Trial 6 [MULF]: red large triangle → red
+Trial 7 [PRAX]: yellow small triangle → small
+Trial 8 [PRAX]: red small oval → small
+Trial 9 [MULF]: orange small oval → orange
+
+Now answer:
+Trial 10 [MULF]: black small circle → ?
+
+Respond with the single answer word only.",black
+task_switch_2_3,2,10,2,TIGL,ZARN,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: red large star → red
+Trial 2 [TIGL]: red large triangle → red
+Trial 3 [ZARN]: blue small triangle → small
+Trial 4 [ZARN]: yellow small star → small
+Trial 5 [TIGL]: orange large hexagon → orange
+Trial 6 [TIGL]: blue large hexagon → blue
+Trial 7 [ZARN]: black small diamond → small
+Trial 8 [ZARN]: purple small circle → small
+Trial 9 [TIGL]: blue large hexagon → blue
+
+Now answer:
+Trial 10 [TIGL]: white large circle → ?
+
+Respond with the single answer word only.",white
+task_switch_2_4,2,10,2,ZARN,SNOX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: green small oval → green
+Trial 2 [ZARN]: white large square → white
+Trial 3 [SNOX]: red small diamond → small
+Trial 4 [SNOX]: black large circle → large
+Trial 5 [ZARN]: blue large circle → blue
+Trial 6 [ZARN]: green large circle → green
+Trial 7 [SNOX]: yellow small hexagon → small
+Trial 8 [SNOX]: blue large triangle → large
+Trial 9 [ZARN]: yellow large pentagon → yellow
+
+Now answer:
+Trial 10 [ZARN]: white small square → ?
+
+Respond with the single answer word only.",white
+task_switch_2_5,2,10,2,SNOX,ZARN,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: blue large diamond → blue
+Trial 2 [SNOX]: blue large hexagon → blue
+Trial 3 [ZARN]: orange small star → small
+Trial 4 [ZARN]: black large diamond → large
+Trial 5 [SNOX]: orange large hexagon → orange
+Trial 6 [SNOX]: green large square → green
+Trial 7 [ZARN]: purple small square → small
+Trial 8 [ZARN]: blue large triangle → large
+Trial 9 [SNOX]: white small hexagon → white
+
+Now answer:
+Trial 10 [SNOX]: orange large square → ?
+
+Respond with the single answer word only.",orange
+task_switch_2_6,2,10,2,VELO,ZARN,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: purple large pentagon → purple
+Trial 2 [VELO]: purple small triangle → purple
+Trial 3 [ZARN]: blue small hexagon → small
+Trial 4 [ZARN]: black large square → large
+Trial 5 [VELO]: red small pentagon → red
+Trial 6 [VELO]: blue large hexagon → blue
+Trial 7 [ZARN]: red large hexagon → large
+Trial 8 [ZARN]: white small diamond → small
+Trial 9 [VELO]: green large triangle → green
+
+Now answer:
+Trial 10 [VELO]: green large star → ?
+
+Respond with the single answer word only.",green
+task_switch_2_7,2,10,2,DREV,MULF,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: green small triangle → green
+Trial 2 [DREV]: white large hexagon → white
+Trial 3 [MULF]: purple large square → large
+Trial 4 [MULF]: orange large diamond → large
+Trial 5 [DREV]: black small oval → black
+Trial 6 [DREV]: blue small star → blue
+Trial 7 [MULF]: red large pentagon → large
+Trial 8 [MULF]: white large oval → large
+Trial 9 [DREV]: orange large triangle → orange
+
+Now answer:
+Trial 10 [DREV]: purple large diamond → ?
+
+Respond with the single answer word only.",purple
+task_switch_2_8,2,10,2,PRAX,QIPT,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: green large pentagon → green
+Trial 2 [PRAX]: purple large diamond → purple
+Trial 3 [QIPT]: orange large star → large
+Trial 4 [QIPT]: white large square → large
+Trial 5 [PRAX]: yellow small circle → yellow
+Trial 6 [PRAX]: black small oval → black
+Trial 7 [QIPT]: purple small hexagon → small
+Trial 8 [QIPT]: black small star → small
+Trial 9 [PRAX]: yellow large triangle → yellow
+
+Now answer:
+Trial 10 [PRAX]: white large square → ?
+
+Respond with the single answer word only.",white
+task_switch_2_9,2,10,2,PRAX,DREV,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: black large hexagon → black
+Trial 2 [PRAX]: red large square → red
+Trial 3 [DREV]: blue small pentagon → small
+Trial 4 [DREV]: green small hexagon → small
+Trial 5 [PRAX]: orange large square → orange
+Trial 6 [PRAX]: red small star → red
+Trial 7 [DREV]: yellow small oval → small
+Trial 8 [DREV]: orange large oval → large
+Trial 9 [PRAX]: green large circle → green
+
+Now answer:
+Trial 10 [PRAX]: black small star → ?
+
+Respond with the single answer word only.",black
+task_switch_2_10,2,10,2,TIGL,ZARN,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: blue small pentagon → blue
+Trial 2 [TIGL]: purple large oval → purple
+Trial 3 [ZARN]: yellow large pentagon → large
+Trial 4 [ZARN]: black small oval → small
+Trial 5 [TIGL]: black large square → black
+Trial 6 [TIGL]: purple small square → purple
+Trial 7 [ZARN]: red large square → large
+Trial 8 [ZARN]: green small triangle → small
+Trial 9 [TIGL]: green large hexagon → green
+
+Now answer:
+Trial 10 [TIGL]: black small hexagon → ?
+
+Respond with the single answer word only.",black
+task_switch_2_11,2,10,2,QIPT,VELO,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: white large circle → white
+Trial 2 [QIPT]: yellow large hexagon → yellow
+Trial 3 [VELO]: white small diamond → small
+Trial 4 [VELO]: yellow large square → large
+Trial 5 [QIPT]: blue small pentagon → blue
+Trial 6 [QIPT]: orange small oval → orange
+Trial 7 [VELO]: blue large oval → large
+Trial 8 [VELO]: orange large hexagon → large
+Trial 9 [QIPT]: blue large pentagon → blue
+
+Now answer:
+Trial 10 [QIPT]: black small star → ?
+
+Respond with the single answer word only.",black
+task_switch_2_12,2,10,2,VELO,SNOX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: green large square → green
+Trial 2 [VELO]: yellow large square → yellow
+Trial 3 [SNOX]: green large triangle → large
+Trial 4 [SNOX]: white large triangle → large
+Trial 5 [VELO]: white large triangle → white
+Trial 6 [VELO]: black small triangle → black
+Trial 7 [SNOX]: black large triangle → large
+Trial 8 [SNOX]: green large oval → large
+Trial 9 [VELO]: red large circle → red
+
+Now answer:
+Trial 10 [VELO]: black small diamond → ?
+
+Respond with the single answer word only.",black
+task_switch_2_13,2,10,2,TIGL,DREV,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: black large oval → black
+Trial 2 [TIGL]: white large oval → white
+Trial 3 [DREV]: green small circle → small
+Trial 4 [DREV]: yellow large circle → large
+Trial 5 [TIGL]: purple small star → purple
+Trial 6 [TIGL]: green large oval → green
+Trial 7 [DREV]: blue small star → small
+Trial 8 [DREV]: orange small oval → small
+Trial 9 [TIGL]: yellow large square → yellow
+
+Now answer:
+Trial 10 [TIGL]: yellow large circle → ?
+
+Respond with the single answer word only.",yellow
+task_switch_2_14,2,10,2,PRAX,QIPT,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: orange small oval → orange
+Trial 2 [PRAX]: blue small diamond → blue
+Trial 3 [QIPT]: orange large triangle → large
+Trial 4 [QIPT]: green small diamond → small
+Trial 5 [PRAX]: red large star → red
+Trial 6 [PRAX]: green large star → green
+Trial 7 [QIPT]: purple large square → large
+Trial 8 [QIPT]: green large circle → large
+Trial 9 [PRAX]: purple small triangle → purple
+
+Now answer:
+Trial 10 [PRAX]: yellow small pentagon → ?
+
+Respond with the single answer word only.",yellow
+task_switch_2_15,2,10,2,MULF,TIGL,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: white large triangle → white
+Trial 2 [MULF]: purple large hexagon → purple
+Trial 3 [TIGL]: black small square → small
+Trial 4 [TIGL]: white large pentagon → large
+Trial 5 [MULF]: black large pentagon → black
+Trial 6 [MULF]: red small oval → red
+Trial 7 [TIGL]: orange small hexagon → small
+Trial 8 [TIGL]: yellow large diamond → large
+Trial 9 [MULF]: black large pentagon → black
+
+Now answer:
+Trial 10 [MULF]: purple large triangle → ?
+
+Respond with the single answer word only.",purple
+task_switch_2_16,2,10,2,PRAX,TIGL,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: orange small circle → orange
+Trial 2 [PRAX]: blue large circle → blue
+Trial 3 [TIGL]: blue small oval → small
+Trial 4 [TIGL]: black small hexagon → small
+Trial 5 [PRAX]: yellow small star → yellow
+Trial 6 [PRAX]: green large square → green
+Trial 7 [TIGL]: orange large square → large
+Trial 8 [TIGL]: orange small circle → small
+Trial 9 [PRAX]: white large diamond → white
+
+Now answer:
+Trial 10 [PRAX]: white small square → ?
+
+Respond with the single answer word only.",white
+task_switch_2_17,2,10,2,ZARN,VELO,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: black small triangle → black
+Trial 2 [ZARN]: yellow large circle → yellow
+Trial 3 [VELO]: red large square → large
+Trial 4 [VELO]: white small oval → small
+Trial 5 [ZARN]: blue small hexagon → blue
+Trial 6 [ZARN]: blue small square → blue
+Trial 7 [VELO]: orange large star → large
+Trial 8 [VELO]: green large triangle → large
+Trial 9 [ZARN]: green small circle → green
+
+Now answer:
+Trial 10 [ZARN]: green large pentagon → ?
+
+Respond with the single answer word only.",green
+task_switch_2_18,2,10,2,MULF,SNOX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: green large oval → green
+Trial 2 [MULF]: yellow small square → yellow
+Trial 3 [SNOX]: green small hexagon → small
+Trial 4 [SNOX]: orange large pentagon → large
+Trial 5 [MULF]: green small star → green
+Trial 6 [MULF]: blue small star → blue
+Trial 7 [SNOX]: red large diamond → large
+Trial 8 [SNOX]: yellow large star → large
+Trial 9 [MULF]: red small oval → red
+
+Now answer:
+Trial 10 [MULF]: white small diamond → ?
+
+Respond with the single answer word only.",white
+task_switch_2_19,2,10,2,PRAX,SNOX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: blue small pentagon → blue
+Trial 2 [PRAX]: orange small hexagon → orange
+Trial 3 [SNOX]: white large triangle → large
+Trial 4 [SNOX]: black small circle → small
+Trial 5 [PRAX]: blue small star → blue
+Trial 6 [PRAX]: yellow small circle → yellow
+Trial 7 [SNOX]: white large hexagon → large
+Trial 8 [SNOX]: white large square → large
+Trial 9 [PRAX]: green large square → green
+
+Now answer:
+Trial 10 [PRAX]: purple small diamond → ?
+
+Respond with the single answer word only.",purple
+task_switch_2_20,2,10,2,QIPT,DREV,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: orange large square → orange
+Trial 2 [QIPT]: purple large diamond → purple
+Trial 3 [DREV]: red small square → small
+Trial 4 [DREV]: white small oval → small
+Trial 5 [QIPT]: red large triangle → red
+Trial 6 [QIPT]: blue small triangle → blue
+Trial 7 [DREV]: red small oval → small
+Trial 8 [DREV]: orange large triangle → large
+Trial 9 [QIPT]: orange small star → orange
+
+Now answer:
+Trial 10 [QIPT]: blue small pentagon → ?
+
+Respond with the single answer word only.",blue
+task_switch_2_21,2,10,2,TIGL,QIPT,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: blue large square → blue
+Trial 2 [TIGL]: black large pentagon → black
+Trial 3 [QIPT]: red large triangle → large
+Trial 4 [QIPT]: orange small star → small
+Trial 5 [TIGL]: blue small diamond → blue
+Trial 6 [TIGL]: red small circle → red
+Trial 7 [QIPT]: yellow small oval → small
+Trial 8 [QIPT]: orange large triangle → large
+Trial 9 [TIGL]: green small hexagon → green
+
+Now answer:
+Trial 10 [TIGL]: yellow large diamond → ?
+
+Respond with the single answer word only.",yellow
+task_switch_2_22,2,10,2,TIGL,SNOX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: orange large square → orange
+Trial 2 [TIGL]: orange small circle → orange
+Trial 3 [SNOX]: green small circle → small
+Trial 4 [SNOX]: white small oval → small
+Trial 5 [TIGL]: purple large pentagon → purple
+Trial 6 [TIGL]: blue large circle → blue
+Trial 7 [SNOX]: orange small star → small
+Trial 8 [SNOX]: purple small oval → small
+Trial 9 [TIGL]: orange large diamond → orange
+
+Now answer:
+Trial 10 [TIGL]: yellow small circle → ?
+
+Respond with the single answer word only.",yellow
+task_switch_2_23,2,10,2,TIGL,ZARN,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: yellow large circle → yellow
+Trial 2 [TIGL]: orange small hexagon → orange
+Trial 3 [ZARN]: purple small diamond → small
+Trial 4 [ZARN]: yellow large oval → large
+Trial 5 [TIGL]: red small star → red
+Trial 6 [TIGL]: blue small diamond → blue
+Trial 7 [ZARN]: white large oval → large
+Trial 8 [ZARN]: blue small triangle → small
+Trial 9 [TIGL]: white small circle → white
+
+Now answer:
+Trial 10 [TIGL]: white small diamond → ?
+
+Respond with the single answer word only.",white
+task_switch_2_24,2,10,2,DREV,QIPT,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: orange large pentagon → orange
+Trial 2 [DREV]: orange large star → orange
+Trial 3 [QIPT]: yellow small diamond → small
+Trial 4 [QIPT]: green small triangle → small
+Trial 5 [DREV]: blue small oval → blue
+Trial 6 [DREV]: black large hexagon → black
+Trial 7 [QIPT]: blue large diamond → large
+Trial 8 [QIPT]: black large oval → large
+Trial 9 [DREV]: purple small square → purple
+
+Now answer:
+Trial 10 [DREV]: green large circle → ?
+
+Respond with the single answer word only.",green
+task_switch_2_25,2,10,2,MULF,TIGL,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: orange small square → orange
+Trial 2 [MULF]: yellow large hexagon → yellow
+Trial 3 [TIGL]: red large star → large
+Trial 4 [TIGL]: green small hexagon → small
+Trial 5 [MULF]: black small square → black
+Trial 6 [MULF]: black small triangle → black
+Trial 7 [TIGL]: blue small circle → small
+Trial 8 [TIGL]: yellow small diamond → small
+Trial 9 [MULF]: white large square → white
+
+Now answer:
+Trial 10 [MULF]: purple small circle → ?
+
+Respond with the single answer word only.",purple
+task_switch_2_26,2,10,2,VELO,PRAX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: black small square → black
+Trial 2 [VELO]: orange small circle → orange
+Trial 3 [PRAX]: black small triangle → small
+Trial 4 [PRAX]: white large oval → large
+Trial 5 [VELO]: red large hexagon → red
+Trial 6 [VELO]: green large diamond → green
+Trial 7 [PRAX]: green large star → large
+Trial 8 [PRAX]: black small circle → small
+Trial 9 [VELO]: yellow large oval → yellow
+
+Now answer:
+Trial 10 [VELO]: white large circle → ?
+
+Respond with the single answer word only.",white
+task_switch_2_27,2,10,2,VELO,QIPT,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: white small hexagon → white
+Trial 2 [VELO]: yellow small circle → yellow
+Trial 3 [QIPT]: white large oval → large
+Trial 4 [QIPT]: black large pentagon → large
+Trial 5 [VELO]: white large triangle → white
+Trial 6 [VELO]: red large diamond → red
+Trial 7 [QIPT]: red large circle → large
+Trial 8 [QIPT]: black large diamond → large
+Trial 9 [VELO]: green small diamond → green
+
+Now answer:
+Trial 10 [VELO]: yellow large circle → ?
+
+Respond with the single answer word only.",yellow
+task_switch_2_28,2,10,2,MULF,DREV,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: white large triangle → white
+Trial 2 [MULF]: green small pentagon → green
+Trial 3 [DREV]: orange small pentagon → small
+Trial 4 [DREV]: green small oval → small
+Trial 5 [MULF]: purple small oval → purple
+Trial 6 [MULF]: red small circle → red
+Trial 7 [DREV]: yellow small circle → small
+Trial 8 [DREV]: black small pentagon → small
+Trial 9 [MULF]: yellow small pentagon → yellow
+
+Now answer:
+Trial 10 [MULF]: green large circle → ?
+
+Respond with the single answer word only.",green
+task_switch_2_29,2,10,2,ZARN,VELO,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: green small pentagon → green
+Trial 2 [ZARN]: blue large hexagon → blue
+Trial 3 [VELO]: blue large star → large
+Trial 4 [VELO]: orange small triangle → small
+Trial 5 [ZARN]: white large pentagon → white
+Trial 6 [ZARN]: green large diamond → green
+Trial 7 [VELO]: green large star → large
+Trial 8 [VELO]: purple small triangle → small
+Trial 9 [ZARN]: red large circle → red
+
+Now answer:
+Trial 10 [ZARN]: green large diamond → ?
+
+Respond with the single answer word only.",green
+task_switch_2_30,2,10,2,VELO,MULF,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: green large square → green
+Trial 2 [VELO]: yellow large pentagon → yellow
+Trial 3 [MULF]: green small pentagon → small
+Trial 4 [MULF]: black small star → small
+Trial 5 [VELO]: yellow small square → yellow
+Trial 6 [VELO]: orange large square → orange
+Trial 7 [MULF]: red small hexagon → small
+Trial 8 [MULF]: black large triangle → large
+Trial 9 [VELO]: white large hexagon → white
+
+Now answer:
+Trial 10 [VELO]: orange large square → ?
+
+Respond with the single answer word only.",orange
+task_switch_2_31,2,10,2,PRAX,TIGL,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: yellow small oval → yellow
+Trial 2 [PRAX]: blue small star → blue
+Trial 3 [TIGL]: red large star → large
+Trial 4 [TIGL]: blue small pentagon → small
+Trial 5 [PRAX]: green large triangle → green
+Trial 6 [PRAX]: blue small pentagon → blue
+Trial 7 [TIGL]: black small hexagon → small
+Trial 8 [TIGL]: green large triangle → large
+Trial 9 [PRAX]: red small pentagon → red
+
+Now answer:
+Trial 10 [PRAX]: yellow small hexagon → ?
+
+Respond with the single answer word only.",yellow
+task_switch_2_32,2,10,2,DREV,SNOX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: purple large diamond → purple
+Trial 2 [DREV]: blue small hexagon → blue
+Trial 3 [SNOX]: black small circle → small
+Trial 4 [SNOX]: orange small hexagon → small
+Trial 5 [DREV]: blue large oval → blue
+Trial 6 [DREV]: yellow small circle → yellow
+Trial 7 [SNOX]: yellow small star → small
+Trial 8 [SNOX]: blue large square → large
+Trial 9 [DREV]: purple large oval → purple
+
+Now answer:
+Trial 10 [DREV]: black large square → ?
+
+Respond with the single answer word only.",black
+task_switch_2_33,2,10,2,TIGL,VELO,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: orange large pentagon → orange
+Trial 2 [TIGL]: green large circle → green
+Trial 3 [VELO]: purple large oval → large
+Trial 4 [VELO]: purple small star → small
+Trial 5 [TIGL]: red small square → red
+Trial 6 [TIGL]: blue large hexagon → blue
+Trial 7 [VELO]: yellow small hexagon → small
+Trial 8 [VELO]: white large diamond → large
+Trial 9 [TIGL]: black large square → black
+
+Now answer:
+Trial 10 [TIGL]: white small triangle → ?
+
+Respond with the single answer word only.",white
+task_switch_2_34,2,10,2,VELO,TIGL,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: black small triangle → black
+Trial 2 [VELO]: yellow small triangle → yellow
+Trial 3 [TIGL]: red large square → large
+Trial 4 [TIGL]: white small triangle → small
+Trial 5 [VELO]: purple large square → purple
+Trial 6 [VELO]: blue large hexagon → blue
+Trial 7 [TIGL]: orange large oval → large
+Trial 8 [TIGL]: red large square → large
+Trial 9 [VELO]: white small triangle → white
+
+Now answer:
+Trial 10 [VELO]: blue small square → ?
+
+Respond with the single answer word only.",blue
+task_switch_2_35,2,10,2,DREV,TIGL,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: orange large star → orange
+Trial 2 [DREV]: white large oval → white
+Trial 3 [TIGL]: red small star → small
+Trial 4 [TIGL]: white small hexagon → small
+Trial 5 [DREV]: red large pentagon → red
+Trial 6 [DREV]: yellow small oval → yellow
+Trial 7 [TIGL]: purple large circle → large
+Trial 8 [TIGL]: orange large star → large
+Trial 9 [DREV]: purple large square → purple
+
+Now answer:
+Trial 10 [DREV]: yellow small star → ?
+
+Respond with the single answer word only.",yellow
+task_switch_2_36,2,10,2,PRAX,TIGL,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: orange large hexagon → orange
+Trial 2 [PRAX]: blue small oval → blue
+Trial 3 [TIGL]: yellow large oval → large
+Trial 4 [TIGL]: orange small triangle → small
+Trial 5 [PRAX]: blue large hexagon → blue
+Trial 6 [PRAX]: green small triangle → green
+Trial 7 [TIGL]: yellow small circle → small
+Trial 8 [TIGL]: yellow small oval → small
+Trial 9 [PRAX]: red large diamond → red
+
+Now answer:
+Trial 10 [PRAX]: purple large oval → ?
+
+Respond with the single answer word only.",purple
+task_switch_2_37,2,10,2,TIGL,SNOX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: blue small diamond → blue
+Trial 2 [TIGL]: orange large oval → orange
+Trial 3 [SNOX]: green large pentagon → large
+Trial 4 [SNOX]: orange small star → small
+Trial 5 [TIGL]: blue large circle → blue
+Trial 6 [TIGL]: white small triangle → white
+Trial 7 [SNOX]: yellow small diamond → small
+Trial 8 [SNOX]: yellow large hexagon → large
+Trial 9 [TIGL]: red small oval → red
+
+Now answer:
+Trial 10 [TIGL]: green small circle → ?
+
+Respond with the single answer word only.",green
+task_switch_2_38,2,10,2,MULF,QIPT,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: purple large hexagon → purple
+Trial 2 [MULF]: white large oval → white
+Trial 3 [QIPT]: purple small oval → small
+Trial 4 [QIPT]: purple large square → large
+Trial 5 [MULF]: red large star → red
+Trial 6 [MULF]: purple small oval → purple
+Trial 7 [QIPT]: blue large star → large
+Trial 8 [QIPT]: orange large star → large
+Trial 9 [MULF]: purple small triangle → purple
+
+Now answer:
+Trial 10 [MULF]: yellow small hexagon → ?
+
+Respond with the single answer word only.",yellow
+task_switch_2_39,2,10,2,SNOX,PRAX,False,A,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: green small oval → green
+Trial 2 [SNOX]: purple large hexagon → purple
+Trial 3 [PRAX]: white large circle → large
+Trial 4 [PRAX]: yellow large diamond → large
+Trial 5 [SNOX]: black large star → black
+Trial 6 [SNOX]: green small star → green
+Trial 7 [PRAX]: blue large triangle → large
+Trial 8 [PRAX]: purple small pentagon → small
+Trial 9 [SNOX]: blue small pentagon → blue
+
+Now answer:
+Trial 10 [SNOX]: yellow large hexagon → ?
+
+Respond with the single answer word only.",yellow
+task_switch_3_0,3,12,1,SNOX,QIPT,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: purple large oval → purple
+Trial 2 [QIPT]: blue large circle → large
+Trial 3 [SNOX]: blue large diamond → blue
+Trial 4 [QIPT]: blue large star → large
+Trial 5 [SNOX]: white small triangle → white
+Trial 6 [QIPT]: green small pentagon → small
+Trial 7 [SNOX]: white large triangle → white
+Trial 8 [QIPT]: orange small square → small
+Trial 9 [SNOX]: black large triangle → black
+Trial 10 [QIPT]: orange small circle → small
+Trial 11 [SNOX]: black large diamond → black
+
+Now answer:
+Trial 12 [QIPT]: green small oval → ?
+
+Respond with the single answer word only.",small
+task_switch_3_1,3,12,1,VELO,PRAX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: white large hexagon → white
+Trial 2 [PRAX]: white large hexagon → large
+Trial 3 [VELO]: red small diamond → red
+Trial 4 [PRAX]: orange small pentagon → small
+Trial 5 [VELO]: yellow small circle → yellow
+Trial 6 [PRAX]: yellow small pentagon → small
+Trial 7 [VELO]: purple small square → purple
+Trial 8 [PRAX]: white large triangle → large
+Trial 9 [VELO]: blue small star → blue
+Trial 10 [PRAX]: purple large pentagon → large
+Trial 11 [VELO]: white small pentagon → white
+
+Now answer:
+Trial 12 [PRAX]: black large diamond → ?
+
+Respond with the single answer word only.",large
+task_switch_3_2,3,12,1,QIPT,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: white small diamond → white
+Trial 2 [TIGL]: yellow small diamond → small
+Trial 3 [QIPT]: red small square → red
+Trial 4 [TIGL]: orange small hexagon → small
+Trial 5 [QIPT]: purple small circle → purple
+Trial 6 [TIGL]: blue small circle → small
+Trial 7 [QIPT]: blue large oval → blue
+Trial 8 [TIGL]: white small star → small
+Trial 9 [QIPT]: black small diamond → black
+Trial 10 [TIGL]: red large hexagon → large
+Trial 11 [QIPT]: blue large triangle → blue
+
+Now answer:
+Trial 12 [TIGL]: white small square → ?
+
+Respond with the single answer word only.",small
+task_switch_3_3,3,12,1,DREV,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: blue large diamond → blue
+Trial 2 [ZARN]: yellow large diamond → large
+Trial 3 [DREV]: orange large star → orange
+Trial 4 [ZARN]: green small oval → small
+Trial 5 [DREV]: yellow large pentagon → yellow
+Trial 6 [ZARN]: yellow small circle → small
+Trial 7 [DREV]: blue small oval → blue
+Trial 8 [ZARN]: green small square → small
+Trial 9 [DREV]: blue large diamond → blue
+Trial 10 [ZARN]: black large star → large
+Trial 11 [DREV]: black small square → black
+
+Now answer:
+Trial 12 [ZARN]: green small star → ?
+
+Respond with the single answer word only.",small
+task_switch_3_4,3,12,1,SNOX,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: orange large square → orange
+Trial 2 [TIGL]: blue small circle → small
+Trial 3 [SNOX]: green small pentagon → green
+Trial 4 [TIGL]: orange large star → large
+Trial 5 [SNOX]: blue large pentagon → blue
+Trial 6 [TIGL]: green small hexagon → small
+Trial 7 [SNOX]: white large star → white
+Trial 8 [TIGL]: white large hexagon → large
+Trial 9 [SNOX]: green small triangle → green
+Trial 10 [TIGL]: red small square → small
+Trial 11 [SNOX]: white large oval → white
+
+Now answer:
+Trial 12 [TIGL]: green large pentagon → ?
+
+Respond with the single answer word only.",large
+task_switch_3_5,3,12,1,ZARN,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: green large oval → green
+Trial 2 [TIGL]: blue large oval → large
+Trial 3 [ZARN]: red small star → red
+Trial 4 [TIGL]: orange small diamond → small
+Trial 5 [ZARN]: orange small hexagon → orange
+Trial 6 [TIGL]: yellow large pentagon → large
+Trial 7 [ZARN]: white small circle → white
+Trial 8 [TIGL]: red small oval → small
+Trial 9 [ZARN]: black small square → black
+Trial 10 [TIGL]: black large diamond → large
+Trial 11 [ZARN]: orange large circle → orange
+
+Now answer:
+Trial 12 [TIGL]: yellow large hexagon → ?
+
+Respond with the single answer word only.",large
+task_switch_3_6,3,12,1,MULF,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: black large oval → black
+Trial 2 [ZARN]: blue large oval → large
+Trial 3 [MULF]: orange small oval → orange
+Trial 4 [ZARN]: red small hexagon → small
+Trial 5 [MULF]: white small circle → white
+Trial 6 [ZARN]: blue large diamond → large
+Trial 7 [MULF]: black large pentagon → black
+Trial 8 [ZARN]: red small oval → small
+Trial 9 [MULF]: orange large pentagon → orange
+Trial 10 [ZARN]: black small square → small
+Trial 11 [MULF]: yellow small pentagon → yellow
+
+Now answer:
+Trial 12 [ZARN]: orange large pentagon → ?
+
+Respond with the single answer word only.",large
+task_switch_3_7,3,12,1,VELO,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: green large triangle → green
+Trial 2 [ZARN]: white small star → small
+Trial 3 [VELO]: yellow small square → yellow
+Trial 4 [ZARN]: white small oval → small
+Trial 5 [VELO]: yellow large square → yellow
+Trial 6 [ZARN]: white small square → small
+Trial 7 [VELO]: black large triangle → black
+Trial 8 [ZARN]: black small circle → small
+Trial 9 [VELO]: white large triangle → white
+Trial 10 [ZARN]: green small square → small
+Trial 11 [VELO]: white large hexagon → white
+
+Now answer:
+Trial 12 [ZARN]: white small star → ?
+
+Respond with the single answer word only.",small
+task_switch_3_8,3,12,1,TIGL,QIPT,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: purple large triangle → purple
+Trial 2 [QIPT]: green large star → large
+Trial 3 [TIGL]: orange small diamond → orange
+Trial 4 [QIPT]: yellow large pentagon → large
+Trial 5 [TIGL]: green small pentagon → green
+Trial 6 [QIPT]: blue large oval → large
+Trial 7 [TIGL]: white large hexagon → white
+Trial 8 [QIPT]: red small circle → small
+Trial 9 [TIGL]: white small circle → white
+Trial 10 [QIPT]: red small star → small
+Trial 11 [TIGL]: green large star → green
+
+Now answer:
+Trial 12 [QIPT]: green small star → ?
+
+Respond with the single answer word only.",small
+task_switch_3_9,3,12,1,MULF,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: red large oval → red
+Trial 2 [TIGL]: blue small hexagon → small
+Trial 3 [MULF]: yellow large circle → yellow
+Trial 4 [TIGL]: white large hexagon → large
+Trial 5 [MULF]: orange small circle → orange
+Trial 6 [TIGL]: purple small oval → small
+Trial 7 [MULF]: yellow large diamond → yellow
+Trial 8 [TIGL]: yellow large oval → large
+Trial 9 [MULF]: green small triangle → green
+Trial 10 [TIGL]: green small hexagon → small
+Trial 11 [MULF]: red large star → red
+
+Now answer:
+Trial 12 [TIGL]: purple small triangle → ?
+
+Respond with the single answer word only.",small
+task_switch_3_10,3,12,1,DREV,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: orange large triangle → orange
+Trial 2 [ZARN]: red small pentagon → small
+Trial 3 [DREV]: red large oval → red
+Trial 4 [ZARN]: orange small pentagon → small
+Trial 5 [DREV]: yellow small square → yellow
+Trial 6 [ZARN]: green large hexagon → large
+Trial 7 [DREV]: blue large diamond → blue
+Trial 8 [ZARN]: yellow large pentagon → large
+Trial 9 [DREV]: orange large diamond → orange
+Trial 10 [ZARN]: black small square → small
+Trial 11 [DREV]: orange large diamond → orange
+
+Now answer:
+Trial 12 [ZARN]: yellow small pentagon → ?
+
+Respond with the single answer word only.",small
+task_switch_3_11,3,12,1,TIGL,PRAX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: blue large star → blue
+Trial 2 [PRAX]: purple small pentagon → small
+Trial 3 [TIGL]: black large circle → black
+Trial 4 [PRAX]: purple small pentagon → small
+Trial 5 [TIGL]: blue small triangle → blue
+Trial 6 [PRAX]: red small diamond → small
+Trial 7 [TIGL]: yellow large square → yellow
+Trial 8 [PRAX]: yellow large square → large
+Trial 9 [TIGL]: green small oval → green
+Trial 10 [PRAX]: orange small square → small
+Trial 11 [TIGL]: blue small triangle → blue
+
+Now answer:
+Trial 12 [PRAX]: purple small diamond → ?
+
+Respond with the single answer word only.",small
+task_switch_3_12,3,12,1,DREV,MULF,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: white large hexagon → white
+Trial 2 [MULF]: white large circle → large
+Trial 3 [DREV]: white small circle → white
+Trial 4 [MULF]: blue small square → small
+Trial 5 [DREV]: orange small star → orange
+Trial 6 [MULF]: purple small star → small
+Trial 7 [DREV]: black large hexagon → black
+Trial 8 [MULF]: red large triangle → large
+Trial 9 [DREV]: yellow small hexagon → yellow
+Trial 10 [MULF]: purple small star → small
+Trial 11 [DREV]: orange small triangle → orange
+
+Now answer:
+Trial 12 [MULF]: blue small circle → ?
+
+Respond with the single answer word only.",small
+task_switch_3_13,3,12,1,TIGL,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: blue large diamond → blue
+Trial 2 [DREV]: orange small hexagon → small
+Trial 3 [TIGL]: green small triangle → green
+Trial 4 [DREV]: yellow large diamond → large
+Trial 5 [TIGL]: blue small circle → blue
+Trial 6 [DREV]: black small star → small
+Trial 7 [TIGL]: blue large square → blue
+Trial 8 [DREV]: yellow large pentagon → large
+Trial 9 [TIGL]: orange small diamond → orange
+Trial 10 [DREV]: blue large square → large
+Trial 11 [TIGL]: yellow large oval → yellow
+
+Now answer:
+Trial 12 [DREV]: black large star → ?
+
+Respond with the single answer word only.",large
+task_switch_3_14,3,12,1,QIPT,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: orange large hexagon → orange
+Trial 2 [DREV]: green small pentagon → small
+Trial 3 [QIPT]: yellow small hexagon → yellow
+Trial 4 [DREV]: purple large triangle → large
+Trial 5 [QIPT]: orange large oval → orange
+Trial 6 [DREV]: black large star → large
+Trial 7 [QIPT]: black small triangle → black
+Trial 8 [DREV]: blue large triangle → large
+Trial 9 [QIPT]: yellow large square → yellow
+Trial 10 [DREV]: blue small circle → small
+Trial 11 [QIPT]: white small circle → white
+
+Now answer:
+Trial 12 [DREV]: purple large triangle → ?
+
+Respond with the single answer word only.",large
+task_switch_3_15,3,12,1,SNOX,MULF,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: yellow large triangle → yellow
+Trial 2 [MULF]: black small hexagon → small
+Trial 3 [SNOX]: orange small diamond → orange
+Trial 4 [MULF]: green small oval → small
+Trial 5 [SNOX]: green small triangle → green
+Trial 6 [MULF]: black large circle → large
+Trial 7 [SNOX]: yellow large diamond → yellow
+Trial 8 [MULF]: blue large pentagon → large
+Trial 9 [SNOX]: yellow small diamond → yellow
+Trial 10 [MULF]: orange large oval → large
+Trial 11 [SNOX]: black small circle → black
+
+Now answer:
+Trial 12 [MULF]: orange small star → ?
+
+Respond with the single answer word only.",small
+task_switch_3_16,3,12,1,DREV,PRAX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: green large hexagon → green
+Trial 2 [PRAX]: orange small star → small
+Trial 3 [DREV]: white small hexagon → white
+Trial 4 [PRAX]: orange large oval → large
+Trial 5 [DREV]: black small triangle → black
+Trial 6 [PRAX]: black small diamond → small
+Trial 7 [DREV]: blue large diamond → blue
+Trial 8 [PRAX]: green small triangle → small
+Trial 9 [DREV]: orange small diamond → orange
+Trial 10 [PRAX]: white large square → large
+Trial 11 [DREV]: black large oval → black
+
+Now answer:
+Trial 12 [PRAX]: yellow small hexagon → ?
+
+Respond with the single answer word only.",small
+task_switch_3_17,3,12,1,ZARN,VELO,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: red small triangle → red
+Trial 2 [VELO]: green small triangle → small
+Trial 3 [ZARN]: red small star → red
+Trial 4 [VELO]: green large circle → large
+Trial 5 [ZARN]: purple small diamond → purple
+Trial 6 [VELO]: black large oval → large
+Trial 7 [ZARN]: green small hexagon → green
+Trial 8 [VELO]: green small star → small
+Trial 9 [ZARN]: green large oval → green
+Trial 10 [VELO]: blue small hexagon → small
+Trial 11 [ZARN]: white small square → white
+
+Now answer:
+Trial 12 [VELO]: red small hexagon → ?
+
+Respond with the single answer word only.",small
+task_switch_3_18,3,12,1,QIPT,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: blue small oval → blue
+Trial 2 [DREV]: red small square → small
+Trial 3 [QIPT]: black small circle → black
+Trial 4 [DREV]: white large pentagon → large
+Trial 5 [QIPT]: red large diamond → red
+Trial 6 [DREV]: black large pentagon → large
+Trial 7 [QIPT]: blue large triangle → blue
+Trial 8 [DREV]: purple large diamond → large
+Trial 9 [QIPT]: blue large hexagon → blue
+Trial 10 [DREV]: purple small circle → small
+Trial 11 [QIPT]: red small circle → red
+
+Now answer:
+Trial 12 [DREV]: white small pentagon → ?
+
+Respond with the single answer word only.",small
+task_switch_3_19,3,12,1,TIGL,QIPT,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: blue small hexagon → blue
+Trial 2 [QIPT]: purple large hexagon → large
+Trial 3 [TIGL]: orange large hexagon → orange
+Trial 4 [QIPT]: yellow large oval → large
+Trial 5 [TIGL]: green large oval → green
+Trial 6 [QIPT]: purple large pentagon → large
+Trial 7 [TIGL]: white small square → white
+Trial 8 [QIPT]: yellow large triangle → large
+Trial 9 [TIGL]: blue small hexagon → blue
+Trial 10 [QIPT]: orange small triangle → small
+Trial 11 [TIGL]: white small square → white
+
+Now answer:
+Trial 12 [QIPT]: green large hexagon → ?
+
+Respond with the single answer word only.",large
+task_switch_3_20,3,12,1,VELO,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: purple small pentagon → purple
+Trial 2 [ZARN]: blue small hexagon → small
+Trial 3 [VELO]: white large circle → white
+Trial 4 [ZARN]: green large oval → large
+Trial 5 [VELO]: red small star → red
+Trial 6 [ZARN]: yellow small diamond → small
+Trial 7 [VELO]: green small pentagon → green
+Trial 8 [ZARN]: yellow small triangle → small
+Trial 9 [VELO]: blue large hexagon → blue
+Trial 10 [ZARN]: orange large hexagon → large
+Trial 11 [VELO]: yellow small square → yellow
+
+Now answer:
+Trial 12 [ZARN]: blue large pentagon → ?
+
+Respond with the single answer word only.",large
+task_switch_3_21,3,12,1,SNOX,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: purple small diamond → purple
+Trial 2 [TIGL]: black large circle → large
+Trial 3 [SNOX]: purple small hexagon → purple
+Trial 4 [TIGL]: blue small star → small
+Trial 5 [SNOX]: orange small star → orange
+Trial 6 [TIGL]: purple large hexagon → large
+Trial 7 [SNOX]: black small pentagon → black
+Trial 8 [TIGL]: black large circle → large
+Trial 9 [SNOX]: black small star → black
+Trial 10 [TIGL]: blue large diamond → large
+Trial 11 [SNOX]: yellow large hexagon → yellow
+
+Now answer:
+Trial 12 [TIGL]: orange small star → ?
+
+Respond with the single answer word only.",small
+task_switch_3_22,3,12,1,MULF,QIPT,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: blue large pentagon → blue
+Trial 2 [QIPT]: blue small oval → small
+Trial 3 [MULF]: orange large diamond → orange
+Trial 4 [QIPT]: purple small diamond → small
+Trial 5 [MULF]: black small diamond → black
+Trial 6 [QIPT]: yellow large diamond → large
+Trial 7 [MULF]: yellow small diamond → yellow
+Trial 8 [QIPT]: orange small square → small
+Trial 9 [MULF]: blue small oval → blue
+Trial 10 [QIPT]: red small oval → small
+Trial 11 [MULF]: orange large oval → orange
+
+Now answer:
+Trial 12 [QIPT]: purple large triangle → ?
+
+Respond with the single answer word only.",large
+task_switch_3_23,3,12,1,DREV,MULF,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: yellow small circle → yellow
+Trial 2 [MULF]: white large circle → large
+Trial 3 [DREV]: orange large triangle → orange
+Trial 4 [MULF]: black small oval → small
+Trial 5 [DREV]: orange small circle → orange
+Trial 6 [MULF]: yellow large square → large
+Trial 7 [DREV]: orange large star → orange
+Trial 8 [MULF]: green large diamond → large
+Trial 9 [DREV]: purple large pentagon → purple
+Trial 10 [MULF]: orange small oval → small
+Trial 11 [DREV]: white small hexagon → white
+
+Now answer:
+Trial 12 [MULF]: orange large hexagon → ?
+
+Respond with the single answer word only.",large
+task_switch_3_24,3,12,1,DREV,MULF,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: green small diamond → green
+Trial 2 [MULF]: blue large diamond → large
+Trial 3 [DREV]: white large diamond → white
+Trial 4 [MULF]: green small oval → small
+Trial 5 [DREV]: red small hexagon → red
+Trial 6 [MULF]: black small pentagon → small
+Trial 7 [DREV]: black large star → black
+Trial 8 [MULF]: red large square → large
+Trial 9 [DREV]: green small diamond → green
+Trial 10 [MULF]: purple large square → large
+Trial 11 [DREV]: black large star → black
+
+Now answer:
+Trial 12 [MULF]: orange large star → ?
+
+Respond with the single answer word only.",large
+task_switch_3_25,3,12,1,SNOX,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: white small pentagon → white
+Trial 2 [ZARN]: yellow small star → small
+Trial 3 [SNOX]: orange large oval → orange
+Trial 4 [ZARN]: black small hexagon → small
+Trial 5 [SNOX]: purple large triangle → purple
+Trial 6 [ZARN]: green large hexagon → large
+Trial 7 [SNOX]: white small square → white
+Trial 8 [ZARN]: green large diamond → large
+Trial 9 [SNOX]: orange large star → orange
+Trial 10 [ZARN]: purple large star → large
+Trial 11 [SNOX]: black large oval → black
+
+Now answer:
+Trial 12 [ZARN]: white small triangle → ?
+
+Respond with the single answer word only.",small
+task_switch_3_26,3,12,1,ZARN,VELO,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: yellow large square → yellow
+Trial 2 [VELO]: yellow small hexagon → small
+Trial 3 [ZARN]: blue small square → blue
+Trial 4 [VELO]: black small circle → small
+Trial 5 [ZARN]: white small square → white
+Trial 6 [VELO]: purple small square → small
+Trial 7 [ZARN]: white large diamond → white
+Trial 8 [VELO]: yellow large oval → large
+Trial 9 [ZARN]: green small triangle → green
+Trial 10 [VELO]: red small pentagon → small
+Trial 11 [ZARN]: orange large oval → orange
+
+Now answer:
+Trial 12 [VELO]: purple large triangle → ?
+
+Respond with the single answer word only.",large
+task_switch_3_27,3,12,1,QIPT,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: black large star → black
+Trial 2 [DREV]: orange large diamond → large
+Trial 3 [QIPT]: blue large star → blue
+Trial 4 [DREV]: orange large star → large
+Trial 5 [QIPT]: green large circle → green
+Trial 6 [DREV]: red small pentagon → small
+Trial 7 [QIPT]: purple large circle → purple
+Trial 8 [DREV]: black large star → large
+Trial 9 [QIPT]: red large star → red
+Trial 10 [DREV]: yellow small pentagon → small
+Trial 11 [QIPT]: yellow large hexagon → yellow
+
+Now answer:
+Trial 12 [DREV]: white small triangle → ?
+
+Respond with the single answer word only.",small
+task_switch_3_28,3,12,1,TIGL,PRAX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: white small star → white
+Trial 2 [PRAX]: blue large diamond → large
+Trial 3 [TIGL]: purple large star → purple
+Trial 4 [PRAX]: white small square → small
+Trial 5 [TIGL]: green small star → green
+Trial 6 [PRAX]: blue large oval → large
+Trial 7 [TIGL]: purple large diamond → purple
+Trial 8 [PRAX]: orange small triangle → small
+Trial 9 [TIGL]: red small triangle → red
+Trial 10 [PRAX]: blue large star → large
+Trial 11 [TIGL]: green large circle → green
+
+Now answer:
+Trial 12 [PRAX]: yellow small triangle → ?
+
+Respond with the single answer word only.",small
+task_switch_3_29,3,12,1,ZARN,MULF,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: yellow large hexagon → yellow
+Trial 2 [MULF]: purple large pentagon → large
+Trial 3 [ZARN]: black small pentagon → black
+Trial 4 [MULF]: blue small circle → small
+Trial 5 [ZARN]: purple large square → purple
+Trial 6 [MULF]: black small diamond → small
+Trial 7 [ZARN]: purple large circle → purple
+Trial 8 [MULF]: blue small hexagon → small
+Trial 9 [ZARN]: black small circle → black
+Trial 10 [MULF]: yellow large square → large
+Trial 11 [ZARN]: yellow large hexagon → yellow
+
+Now answer:
+Trial 12 [MULF]: purple large triangle → ?
+
+Respond with the single answer word only.",large
+task_switch_3_30,3,12,1,ZARN,SNOX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: blue large oval → blue
+Trial 2 [SNOX]: purple small pentagon → small
+Trial 3 [ZARN]: red small square → red
+Trial 4 [SNOX]: yellow large pentagon → large
+Trial 5 [ZARN]: red small star → red
+Trial 6 [SNOX]: blue large diamond → large
+Trial 7 [ZARN]: red small oval → red
+Trial 8 [SNOX]: green large square → large
+Trial 9 [ZARN]: yellow small oval → yellow
+Trial 10 [SNOX]: blue large circle → large
+Trial 11 [ZARN]: red large triangle → red
+
+Now answer:
+Trial 12 [SNOX]: blue small oval → ?
+
+Respond with the single answer word only.",small
+task_switch_3_31,3,12,1,MULF,QIPT,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: orange large diamond → orange
+Trial 2 [QIPT]: red large pentagon → large
+Trial 3 [MULF]: green large circle → green
+Trial 4 [QIPT]: black large star → large
+Trial 5 [MULF]: black small triangle → black
+Trial 6 [QIPT]: orange large oval → large
+Trial 7 [MULF]: purple small square → purple
+Trial 8 [QIPT]: green large star → large
+Trial 9 [MULF]: purple large oval → purple
+Trial 10 [QIPT]: red large triangle → large
+Trial 11 [MULF]: red large diamond → red
+
+Now answer:
+Trial 12 [QIPT]: orange small hexagon → ?
+
+Respond with the single answer word only.",small
+task_switch_3_32,3,12,1,MULF,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: black small star → black
+Trial 2 [DREV]: orange large pentagon → large
+Trial 3 [MULF]: blue small square → blue
+Trial 4 [DREV]: red small triangle → small
+Trial 5 [MULF]: red small square → red
+Trial 6 [DREV]: black small square → small
+Trial 7 [MULF]: red large oval → red
+Trial 8 [DREV]: purple small pentagon → small
+Trial 9 [MULF]: yellow small circle → yellow
+Trial 10 [DREV]: yellow large square → large
+Trial 11 [MULF]: black small pentagon → black
+
+Now answer:
+Trial 12 [DREV]: white large circle → ?
+
+Respond with the single answer word only.",large
+task_switch_3_33,3,12,1,DREV,PRAX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: red small star → red
+Trial 2 [PRAX]: blue small square → small
+Trial 3 [DREV]: blue small hexagon → blue
+Trial 4 [PRAX]: yellow small diamond → small
+Trial 5 [DREV]: green large square → green
+Trial 6 [PRAX]: orange large hexagon → large
+Trial 7 [DREV]: blue small triangle → blue
+Trial 8 [PRAX]: white large triangle → large
+Trial 9 [DREV]: black large pentagon → black
+Trial 10 [PRAX]: orange large hexagon → large
+Trial 11 [DREV]: white large diamond → white
+
+Now answer:
+Trial 12 [PRAX]: yellow large star → ?
+
+Respond with the single answer word only.",large
+task_switch_3_34,3,12,1,SNOX,MULF,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: black large circle → black
+Trial 2 [MULF]: red large circle → large
+Trial 3 [SNOX]: green large circle → green
+Trial 4 [MULF]: purple small diamond → small
+Trial 5 [SNOX]: orange small star → orange
+Trial 6 [MULF]: green small circle → small
+Trial 7 [SNOX]: black large triangle → black
+Trial 8 [MULF]: green large pentagon → large
+Trial 9 [SNOX]: yellow small star → yellow
+Trial 10 [MULF]: purple small hexagon → small
+Trial 11 [SNOX]: yellow small pentagon → yellow
+
+Now answer:
+Trial 12 [MULF]: black small oval → ?
+
+Respond with the single answer word only.",small
+task_switch_3_35,3,12,1,VELO,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: purple small hexagon → purple
+Trial 2 [DREV]: blue small pentagon → small
+Trial 3 [VELO]: orange large hexagon → orange
+Trial 4 [DREV]: blue small circle → small
+Trial 5 [VELO]: white small star → white
+Trial 6 [DREV]: red large triangle → large
+Trial 7 [VELO]: orange small triangle → orange
+Trial 8 [DREV]: red large oval → large
+Trial 9 [VELO]: blue small hexagon → blue
+Trial 10 [DREV]: purple large triangle → large
+Trial 11 [VELO]: green large square → green
+
+Now answer:
+Trial 12 [DREV]: black small hexagon → ?
+
+Respond with the single answer word only.",small
+task_switch_3_36,3,12,1,DREV,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: white large triangle → white
+Trial 2 [ZARN]: green large diamond → large
+Trial 3 [DREV]: black large diamond → black
+Trial 4 [ZARN]: yellow small square → small
+Trial 5 [DREV]: purple large pentagon → purple
+Trial 6 [ZARN]: blue small hexagon → small
+Trial 7 [DREV]: white large pentagon → white
+Trial 8 [ZARN]: yellow large pentagon → large
+Trial 9 [DREV]: red large triangle → red
+Trial 10 [ZARN]: orange large triangle → large
+Trial 11 [DREV]: black small diamond → black
+
+Now answer:
+Trial 12 [ZARN]: yellow large triangle → ?
+
+Respond with the single answer word only.",large
+task_switch_3_37,3,12,1,VELO,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: red small triangle → red
+Trial 2 [ZARN]: purple small pentagon → small
+Trial 3 [VELO]: blue large oval → blue
+Trial 4 [ZARN]: black small pentagon → small
+Trial 5 [VELO]: yellow small diamond → yellow
+Trial 6 [ZARN]: purple large triangle → large
+Trial 7 [VELO]: red large circle → red
+Trial 8 [ZARN]: purple small circle → small
+Trial 9 [VELO]: purple small star → purple
+Trial 10 [ZARN]: red large circle → large
+Trial 11 [VELO]: blue large star → blue
+
+Now answer:
+Trial 12 [ZARN]: orange small circle → ?
+
+Respond with the single answer word only.",small
+task_switch_3_38,3,12,1,DREV,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: white small hexagon → white
+Trial 2 [TIGL]: blue large oval → large
+Trial 3 [DREV]: blue small diamond → blue
+Trial 4 [TIGL]: black small circle → small
+Trial 5 [DREV]: yellow large pentagon → yellow
+Trial 6 [TIGL]: black large triangle → large
+Trial 7 [DREV]: red large pentagon → red
+Trial 8 [TIGL]: orange large diamond → large
+Trial 9 [DREV]: purple small star → purple
+Trial 10 [TIGL]: white small star → small
+Trial 11 [DREV]: yellow small pentagon → yellow
+
+Now answer:
+Trial 12 [TIGL]: white small square → ?
+
+Respond with the single answer word only.",small
+task_switch_3_39,3,12,1,TIGL,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: yellow large diamond → yellow
+Trial 2 [DREV]: green large star → large
+Trial 3 [TIGL]: orange large triangle → orange
+Trial 4 [DREV]: yellow small diamond → small
+Trial 5 [TIGL]: green large triangle → green
+Trial 6 [DREV]: white small triangle → small
+Trial 7 [TIGL]: orange small square → orange
+Trial 8 [DREV]: green large triangle → large
+Trial 9 [TIGL]: red large hexagon → red
+Trial 10 [DREV]: white large oval → large
+Trial 11 [TIGL]: purple small diamond → purple
+
+Now answer:
+Trial 12 [DREV]: blue small triangle → ?
+
+Respond with the single answer word only.",small
+task_switch_4_0,4,14,1,ZARN,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: purple small diamond → purple
+Trial 2 [TIGL]: yellow small pentagon → small
+Trial 3 [ZARN]: blue large triangle → blue
+Trial 4 [TIGL]: black large triangle → large
+Trial 5 [ZARN]: white large oval → white
+Trial 6 [TIGL]: green small diamond → small
+Trial 7 [ZARN]: yellow small hexagon → yellow
+Trial 8 [TIGL]: red large hexagon → large
+Trial 9 [ZARN]: yellow small diamond → yellow
+Trial 10 [TIGL]: blue small oval → small
+Trial 11 [ZARN]: black large oval → black
+Trial 12 [TIGL]: yellow large hexagon → large
+Trial 13 [ZARN]: red large pentagon → red
+
+Now answer:
+Trial 14 [TIGL]: white small square → ?
+
+Respond with the single answer word only.",small
+task_switch_4_1,4,14,1,PRAX,MULF,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: red small hexagon → red
+Trial 2 [MULF]: red large circle → large
+Trial 3 [PRAX]: yellow large oval → yellow
+Trial 4 [MULF]: white large star → large
+Trial 5 [PRAX]: black small hexagon → black
+Trial 6 [MULF]: purple small triangle → small
+Trial 7 [PRAX]: black large square → black
+Trial 8 [MULF]: blue small triangle → small
+Trial 9 [PRAX]: white large pentagon → white
+Trial 10 [MULF]: black small triangle → small
+Trial 11 [PRAX]: black small oval → black
+Trial 12 [MULF]: blue large pentagon → large
+Trial 13 [PRAX]: green small square → green
+
+Now answer:
+Trial 14 [MULF]: blue large pentagon → ?
+
+Respond with the single answer word only.",large
+task_switch_4_2,4,14,1,VELO,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: white small hexagon → white
+Trial 2 [DREV]: white small triangle → small
+Trial 3 [VELO]: orange small triangle → orange
+Trial 4 [DREV]: green small circle → small
+Trial 5 [VELO]: white large star → white
+Trial 6 [DREV]: black large triangle → large
+Trial 7 [VELO]: blue small diamond → blue
+Trial 8 [DREV]: red large circle → large
+Trial 9 [VELO]: black large oval → black
+Trial 10 [DREV]: red large diamond → large
+Trial 11 [VELO]: yellow large oval → yellow
+Trial 12 [DREV]: white large square → large
+Trial 13 [VELO]: red small star → red
+
+Now answer:
+Trial 14 [DREV]: yellow small triangle → ?
+
+Respond with the single answer word only.",small
+task_switch_4_3,4,14,1,QIPT,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: orange small triangle → orange
+Trial 2 [ZARN]: red large pentagon → large
+Trial 3 [QIPT]: blue small square → blue
+Trial 4 [ZARN]: white small triangle → small
+Trial 5 [QIPT]: purple small oval → purple
+Trial 6 [ZARN]: orange small square → small
+Trial 7 [QIPT]: purple large pentagon → purple
+Trial 8 [ZARN]: white small hexagon → small
+Trial 9 [QIPT]: blue large oval → blue
+Trial 10 [ZARN]: green small star → small
+Trial 11 [QIPT]: orange large diamond → orange
+Trial 12 [ZARN]: yellow small square → small
+Trial 13 [QIPT]: blue large star → blue
+
+Now answer:
+Trial 14 [ZARN]: white large star → ?
+
+Respond with the single answer word only.",large
+task_switch_4_4,4,14,1,SNOX,VELO,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: black large oval → black
+Trial 2 [VELO]: green small star → small
+Trial 3 [SNOX]: yellow small square → yellow
+Trial 4 [VELO]: red large square → large
+Trial 5 [SNOX]: yellow large hexagon → yellow
+Trial 6 [VELO]: red large pentagon → large
+Trial 7 [SNOX]: yellow small diamond → yellow
+Trial 8 [VELO]: purple large square → large
+Trial 9 [SNOX]: purple large pentagon → purple
+Trial 10 [VELO]: red small pentagon → small
+Trial 11 [SNOX]: orange large circle → orange
+Trial 12 [VELO]: green small pentagon → small
+Trial 13 [SNOX]: orange large oval → orange
+
+Now answer:
+Trial 14 [VELO]: red small oval → ?
+
+Respond with the single answer word only.",small
+task_switch_4_5,4,14,1,QIPT,SNOX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: black large oval → black
+Trial 2 [SNOX]: white small star → small
+Trial 3 [QIPT]: orange small diamond → orange
+Trial 4 [SNOX]: orange large square → large
+Trial 5 [QIPT]: green large circle → green
+Trial 6 [SNOX]: orange large triangle → large
+Trial 7 [QIPT]: white small square → white
+Trial 8 [SNOX]: purple large circle → large
+Trial 9 [QIPT]: purple large square → purple
+Trial 10 [SNOX]: black small pentagon → small
+Trial 11 [QIPT]: black large diamond → black
+Trial 12 [SNOX]: purple small square → small
+Trial 13 [QIPT]: orange small diamond → orange
+
+Now answer:
+Trial 14 [SNOX]: blue large circle → ?
+
+Respond with the single answer word only.",large
+task_switch_4_6,4,14,1,PRAX,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: green small pentagon → green
+Trial 2 [DREV]: black large pentagon → large
+Trial 3 [PRAX]: green small triangle → green
+Trial 4 [DREV]: yellow small oval → small
+Trial 5 [PRAX]: white small circle → white
+Trial 6 [DREV]: purple small square → small
+Trial 7 [PRAX]: orange large circle → orange
+Trial 8 [DREV]: blue large circle → large
+Trial 9 [PRAX]: purple small pentagon → purple
+Trial 10 [DREV]: yellow small star → small
+Trial 11 [PRAX]: purple large oval → purple
+Trial 12 [DREV]: blue large triangle → large
+Trial 13 [PRAX]: green large square → green
+
+Now answer:
+Trial 14 [DREV]: red small diamond → ?
+
+Respond with the single answer word only.",small
+task_switch_4_7,4,14,1,SNOX,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: orange large triangle → orange
+Trial 2 [DREV]: purple small triangle → small
+Trial 3 [SNOX]: blue large pentagon → blue
+Trial 4 [DREV]: black small triangle → small
+Trial 5 [SNOX]: red large circle → red
+Trial 6 [DREV]: blue large circle → large
+Trial 7 [SNOX]: blue large hexagon → blue
+Trial 8 [DREV]: green large pentagon → large
+Trial 9 [SNOX]: purple large diamond → purple
+Trial 10 [DREV]: blue large triangle → large
+Trial 11 [SNOX]: blue large square → blue
+Trial 12 [DREV]: black large oval → large
+Trial 13 [SNOX]: black small diamond → black
+
+Now answer:
+Trial 14 [DREV]: green large pentagon → ?
+
+Respond with the single answer word only.",large
+task_switch_4_8,4,14,1,TIGL,VELO,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: orange large oval → orange
+Trial 2 [VELO]: black small square → small
+Trial 3 [TIGL]: black small pentagon → black
+Trial 4 [VELO]: black large triangle → large
+Trial 5 [TIGL]: purple large triangle → purple
+Trial 6 [VELO]: blue large square → large
+Trial 7 [TIGL]: orange small star → orange
+Trial 8 [VELO]: black large hexagon → large
+Trial 9 [TIGL]: yellow small triangle → yellow
+Trial 10 [VELO]: black large square → large
+Trial 11 [TIGL]: orange small hexagon → orange
+Trial 12 [VELO]: white large diamond → large
+Trial 13 [TIGL]: green small oval → green
+
+Now answer:
+Trial 14 [VELO]: blue large pentagon → ?
+
+Respond with the single answer word only.",large
+task_switch_4_9,4,14,1,VELO,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: black small star → black
+Trial 2 [TIGL]: white small square → small
+Trial 3 [VELO]: white large oval → white
+Trial 4 [TIGL]: red small diamond → small
+Trial 5 [VELO]: green small triangle → green
+Trial 6 [TIGL]: green large star → large
+Trial 7 [VELO]: white large diamond → white
+Trial 8 [TIGL]: yellow large star → large
+Trial 9 [VELO]: purple large pentagon → purple
+Trial 10 [TIGL]: blue small hexagon → small
+Trial 11 [VELO]: green large circle → green
+Trial 12 [TIGL]: orange small circle → small
+Trial 13 [VELO]: orange small star → orange
+
+Now answer:
+Trial 14 [TIGL]: red small hexagon → ?
+
+Respond with the single answer word only.",small
+task_switch_4_10,4,14,1,TIGL,SNOX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: orange large hexagon → orange
+Trial 2 [SNOX]: white large diamond → large
+Trial 3 [TIGL]: green large triangle → green
+Trial 4 [SNOX]: yellow large pentagon → large
+Trial 5 [TIGL]: white small star → white
+Trial 6 [SNOX]: green small circle → small
+Trial 7 [TIGL]: blue small triangle → blue
+Trial 8 [SNOX]: black large triangle → large
+Trial 9 [TIGL]: blue small hexagon → blue
+Trial 10 [SNOX]: black large triangle → large
+Trial 11 [TIGL]: black large oval → black
+Trial 12 [SNOX]: white large diamond → large
+Trial 13 [TIGL]: green large circle → green
+
+Now answer:
+Trial 14 [SNOX]: black small star → ?
+
+Respond with the single answer word only.",small
+task_switch_4_11,4,14,1,TIGL,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: orange small circle → orange
+Trial 2 [DREV]: black large square → large
+Trial 3 [TIGL]: black small triangle → black
+Trial 4 [DREV]: purple large square → large
+Trial 5 [TIGL]: blue small oval → blue
+Trial 6 [DREV]: blue large circle → large
+Trial 7 [TIGL]: orange small oval → orange
+Trial 8 [DREV]: black large pentagon → large
+Trial 9 [TIGL]: white large star → white
+Trial 10 [DREV]: purple small circle → small
+Trial 11 [TIGL]: purple large circle → purple
+Trial 12 [DREV]: black small circle → small
+Trial 13 [TIGL]: purple small star → purple
+
+Now answer:
+Trial 14 [DREV]: black small triangle → ?
+
+Respond with the single answer word only.",small
+task_switch_4_12,4,14,1,VELO,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: purple large triangle → purple
+Trial 2 [TIGL]: purple large star → large
+Trial 3 [VELO]: red small triangle → red
+Trial 4 [TIGL]: green large pentagon → large
+Trial 5 [VELO]: green large diamond → green
+Trial 6 [TIGL]: black small circle → small
+Trial 7 [VELO]: orange small triangle → orange
+Trial 8 [TIGL]: green large hexagon → large
+Trial 9 [VELO]: white small oval → white
+Trial 10 [TIGL]: green small pentagon → small
+Trial 11 [VELO]: red large square → red
+Trial 12 [TIGL]: red small oval → small
+Trial 13 [VELO]: white large star → white
+
+Now answer:
+Trial 14 [TIGL]: black small hexagon → ?
+
+Respond with the single answer word only.",small
+task_switch_4_13,4,14,1,TIGL,MULF,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: purple small hexagon → purple
+Trial 2 [MULF]: red large oval → large
+Trial 3 [TIGL]: white large circle → white
+Trial 4 [MULF]: blue large hexagon → large
+Trial 5 [TIGL]: purple large star → purple
+Trial 6 [MULF]: purple small star → small
+Trial 7 [TIGL]: white large diamond → white
+Trial 8 [MULF]: yellow large triangle → large
+Trial 9 [TIGL]: orange small circle → orange
+Trial 10 [MULF]: blue small hexagon → small
+Trial 11 [TIGL]: blue small oval → blue
+Trial 12 [MULF]: orange small star → small
+Trial 13 [TIGL]: purple small circle → purple
+
+Now answer:
+Trial 14 [MULF]: red small circle → ?
+
+Respond with the single answer word only.",small
+task_switch_4_14,4,14,1,MULF,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: blue small square → blue
+Trial 2 [DREV]: green large triangle → large
+Trial 3 [MULF]: blue small star → blue
+Trial 4 [DREV]: purple large square → large
+Trial 5 [MULF]: black large hexagon → black
+Trial 6 [DREV]: orange large triangle → large
+Trial 7 [MULF]: blue large circle → blue
+Trial 8 [DREV]: white large pentagon → large
+Trial 9 [MULF]: red large star → red
+Trial 10 [DREV]: green large square → large
+Trial 11 [MULF]: black small hexagon → black
+Trial 12 [DREV]: green large square → large
+Trial 13 [MULF]: green large diamond → green
+
+Now answer:
+Trial 14 [DREV]: blue large star → ?
+
+Respond with the single answer word only.",large
+task_switch_4_15,4,14,1,VELO,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: blue small star → blue
+Trial 2 [ZARN]: black small oval → small
+Trial 3 [VELO]: green small circle → green
+Trial 4 [ZARN]: white large triangle → large
+Trial 5 [VELO]: orange large circle → orange
+Trial 6 [ZARN]: black large hexagon → large
+Trial 7 [VELO]: white small diamond → white
+Trial 8 [ZARN]: red large oval → large
+Trial 9 [VELO]: blue large pentagon → blue
+Trial 10 [ZARN]: purple large circle → large
+Trial 11 [VELO]: blue large pentagon → blue
+Trial 12 [ZARN]: blue large star → large
+Trial 13 [VELO]: yellow small circle → yellow
+
+Now answer:
+Trial 14 [ZARN]: white small star → ?
+
+Respond with the single answer word only.",small
+task_switch_4_16,4,14,1,TIGL,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: orange large square → orange
+Trial 2 [ZARN]: black small triangle → small
+Trial 3 [TIGL]: red small circle → red
+Trial 4 [ZARN]: yellow large hexagon → large
+Trial 5 [TIGL]: blue large oval → blue
+Trial 6 [ZARN]: black small circle → small
+Trial 7 [TIGL]: orange small pentagon → orange
+Trial 8 [ZARN]: red large square → large
+Trial 9 [TIGL]: yellow large triangle → yellow
+Trial 10 [ZARN]: yellow small circle → small
+Trial 11 [TIGL]: green large circle → green
+Trial 12 [ZARN]: black small diamond → small
+Trial 13 [TIGL]: green small triangle → green
+
+Now answer:
+Trial 14 [ZARN]: red large square → ?
+
+Respond with the single answer word only.",large
+task_switch_4_17,4,14,1,PRAX,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: green small square → green
+Trial 2 [DREV]: blue large diamond → large
+Trial 3 [PRAX]: blue small hexagon → blue
+Trial 4 [DREV]: orange large pentagon → large
+Trial 5 [PRAX]: blue small pentagon → blue
+Trial 6 [DREV]: yellow small triangle → small
+Trial 7 [PRAX]: orange small square → orange
+Trial 8 [DREV]: purple small hexagon → small
+Trial 9 [PRAX]: green large triangle → green
+Trial 10 [DREV]: black small circle → small
+Trial 11 [PRAX]: green small hexagon → green
+Trial 12 [DREV]: green small oval → small
+Trial 13 [PRAX]: blue small circle → blue
+
+Now answer:
+Trial 14 [DREV]: green small star → ?
+
+Respond with the single answer word only.",small
+task_switch_4_18,4,14,1,TIGL,SNOX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: black small diamond → black
+Trial 2 [SNOX]: green large oval → large
+Trial 3 [TIGL]: white small triangle → white
+Trial 4 [SNOX]: red small oval → small
+Trial 5 [TIGL]: blue large pentagon → blue
+Trial 6 [SNOX]: white small diamond → small
+Trial 7 [TIGL]: yellow small square → yellow
+Trial 8 [SNOX]: orange small oval → small
+Trial 9 [TIGL]: yellow large circle → yellow
+Trial 10 [SNOX]: yellow small triangle → small
+Trial 11 [TIGL]: black large triangle → black
+Trial 12 [SNOX]: green small circle → small
+Trial 13 [TIGL]: orange large diamond → orange
+
+Now answer:
+Trial 14 [SNOX]: white large pentagon → ?
+
+Respond with the single answer word only.",large
+task_switch_4_19,4,14,1,PRAX,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: blue small triangle → blue
+Trial 2 [ZARN]: green small oval → small
+Trial 3 [PRAX]: blue small diamond → blue
+Trial 4 [ZARN]: black large hexagon → large
+Trial 5 [PRAX]: yellow large diamond → yellow
+Trial 6 [ZARN]: blue large diamond → large
+Trial 7 [PRAX]: blue small hexagon → blue
+Trial 8 [ZARN]: yellow large diamond → large
+Trial 9 [PRAX]: blue large oval → blue
+Trial 10 [ZARN]: red large triangle → large
+Trial 11 [PRAX]: yellow large triangle → yellow
+Trial 12 [ZARN]: white large triangle → large
+Trial 13 [PRAX]: black small pentagon → black
+
+Now answer:
+Trial 14 [ZARN]: purple small pentagon → ?
+
+Respond with the single answer word only.",small
+task_switch_4_20,4,14,1,QIPT,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: red large triangle → red
+Trial 2 [ZARN]: blue large oval → large
+Trial 3 [QIPT]: white small pentagon → white
+Trial 4 [ZARN]: yellow large triangle → large
+Trial 5 [QIPT]: green small square → green
+Trial 6 [ZARN]: white large diamond → large
+Trial 7 [QIPT]: black large star → black
+Trial 8 [ZARN]: red large diamond → large
+Trial 9 [QIPT]: yellow large hexagon → yellow
+Trial 10 [ZARN]: yellow small circle → small
+Trial 11 [QIPT]: white small circle → white
+Trial 12 [ZARN]: black small hexagon → small
+Trial 13 [QIPT]: white large square → white
+
+Now answer:
+Trial 14 [ZARN]: black large diamond → ?
+
+Respond with the single answer word only.",large
+task_switch_4_21,4,14,1,VELO,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: red large diamond → red
+Trial 2 [DREV]: green large star → large
+Trial 3 [VELO]: yellow small circle → yellow
+Trial 4 [DREV]: black large triangle → large
+Trial 5 [VELO]: black small oval → black
+Trial 6 [DREV]: black small hexagon → small
+Trial 7 [VELO]: green large oval → green
+Trial 8 [DREV]: red small hexagon → small
+Trial 9 [VELO]: orange small star → orange
+Trial 10 [DREV]: white large diamond → large
+Trial 11 [VELO]: blue large circle → blue
+Trial 12 [DREV]: orange small square → small
+Trial 13 [VELO]: white large oval → white
+
+Now answer:
+Trial 14 [DREV]: red large pentagon → ?
+
+Respond with the single answer word only.",large
+task_switch_4_22,4,14,1,QIPT,SNOX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: blue small triangle → blue
+Trial 2 [SNOX]: orange small square → small
+Trial 3 [QIPT]: black small diamond → black
+Trial 4 [SNOX]: orange large star → large
+Trial 5 [QIPT]: white large circle → white
+Trial 6 [SNOX]: blue large pentagon → large
+Trial 7 [QIPT]: black large square → black
+Trial 8 [SNOX]: black large oval → large
+Trial 9 [QIPT]: orange small diamond → orange
+Trial 10 [SNOX]: black small square → small
+Trial 11 [QIPT]: white small star → white
+Trial 12 [SNOX]: blue small triangle → small
+Trial 13 [QIPT]: purple small triangle → purple
+
+Now answer:
+Trial 14 [SNOX]: black small diamond → ?
+
+Respond with the single answer word only.",small
+task_switch_4_23,4,14,1,ZARN,QIPT,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: white small oval → white
+Trial 2 [QIPT]: orange large oval → large
+Trial 3 [ZARN]: red large diamond → red
+Trial 4 [QIPT]: blue small diamond → small
+Trial 5 [ZARN]: orange large pentagon → orange
+Trial 6 [QIPT]: orange large oval → large
+Trial 7 [ZARN]: black large triangle → black
+Trial 8 [QIPT]: purple small star → small
+Trial 9 [ZARN]: yellow large pentagon → yellow
+Trial 10 [QIPT]: purple small triangle → small
+Trial 11 [ZARN]: orange large oval → orange
+Trial 12 [QIPT]: green small star → small
+Trial 13 [ZARN]: green small triangle → green
+
+Now answer:
+Trial 14 [QIPT]: green small square → ?
+
+Respond with the single answer word only.",small
+task_switch_4_24,4,14,1,ZARN,QIPT,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: green large star → green
+Trial 2 [QIPT]: orange small diamond → small
+Trial 3 [ZARN]: red large pentagon → red
+Trial 4 [QIPT]: green large oval → large
+Trial 5 [ZARN]: green large square → green
+Trial 6 [QIPT]: red large oval → large
+Trial 7 [ZARN]: green large pentagon → green
+Trial 8 [QIPT]: green small pentagon → small
+Trial 9 [ZARN]: purple large star → purple
+Trial 10 [QIPT]: green large pentagon → large
+Trial 11 [ZARN]: blue large circle → blue
+Trial 12 [QIPT]: green small star → small
+Trial 13 [ZARN]: red large diamond → red
+
+Now answer:
+Trial 14 [QIPT]: black large square → ?
+
+Respond with the single answer word only.",large
+task_switch_4_25,4,14,1,SNOX,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: yellow small star → yellow
+Trial 2 [ZARN]: yellow small square → small
+Trial 3 [SNOX]: black small hexagon → black
+Trial 4 [ZARN]: yellow large pentagon → large
+Trial 5 [SNOX]: red large hexagon → red
+Trial 6 [ZARN]: green large pentagon → large
+Trial 7 [SNOX]: white large circle → white
+Trial 8 [ZARN]: purple large pentagon → large
+Trial 9 [SNOX]: purple large square → purple
+Trial 10 [ZARN]: yellow large hexagon → large
+Trial 11 [SNOX]: black large triangle → black
+Trial 12 [ZARN]: white large triangle → large
+Trial 13 [SNOX]: blue small diamond → blue
+
+Now answer:
+Trial 14 [ZARN]: purple large pentagon → ?
+
+Respond with the single answer word only.",large
+task_switch_4_26,4,14,1,VELO,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: white small circle → white
+Trial 2 [DREV]: white large hexagon → large
+Trial 3 [VELO]: green large triangle → green
+Trial 4 [DREV]: yellow small hexagon → small
+Trial 5 [VELO]: purple large circle → purple
+Trial 6 [DREV]: purple large oval → large
+Trial 7 [VELO]: black small circle → black
+Trial 8 [DREV]: red small star → small
+Trial 9 [VELO]: purple large square → purple
+Trial 10 [DREV]: purple large triangle → large
+Trial 11 [VELO]: black small circle → black
+Trial 12 [DREV]: blue large oval → large
+Trial 13 [VELO]: blue large oval → blue
+
+Now answer:
+Trial 14 [DREV]: white large oval → ?
+
+Respond with the single answer word only.",large
+task_switch_4_27,4,14,1,VELO,QIPT,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: red large triangle → red
+Trial 2 [QIPT]: red small pentagon → small
+Trial 3 [VELO]: black small pentagon → black
+Trial 4 [QIPT]: green small star → small
+Trial 5 [VELO]: orange large pentagon → orange
+Trial 6 [QIPT]: red large star → large
+Trial 7 [VELO]: blue small triangle → blue
+Trial 8 [QIPT]: blue small pentagon → small
+Trial 9 [VELO]: orange large star → orange
+Trial 10 [QIPT]: orange small pentagon → small
+Trial 11 [VELO]: green small triangle → green
+Trial 12 [QIPT]: purple large oval → large
+Trial 13 [VELO]: white large triangle → white
+
+Now answer:
+Trial 14 [QIPT]: blue small triangle → ?
+
+Respond with the single answer word only.",small
+task_switch_4_28,4,14,1,MULF,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: yellow small hexagon → yellow
+Trial 2 [TIGL]: black small square → small
+Trial 3 [MULF]: green small oval → green
+Trial 4 [TIGL]: orange large pentagon → large
+Trial 5 [MULF]: green large pentagon → green
+Trial 6 [TIGL]: green large circle → large
+Trial 7 [MULF]: blue small triangle → blue
+Trial 8 [TIGL]: green small star → small
+Trial 9 [MULF]: green small triangle → green
+Trial 10 [TIGL]: blue large square → large
+Trial 11 [MULF]: blue small oval → blue
+Trial 12 [TIGL]: white small diamond → small
+Trial 13 [MULF]: blue small circle → blue
+
+Now answer:
+Trial 14 [TIGL]: black small star → ?
+
+Respond with the single answer word only.",small
+task_switch_4_29,4,14,1,ZARN,PRAX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: purple small square → purple
+Trial 2 [PRAX]: blue small diamond → small
+Trial 3 [ZARN]: green large circle → green
+Trial 4 [PRAX]: blue small star → small
+Trial 5 [ZARN]: orange large triangle → orange
+Trial 6 [PRAX]: yellow small square → small
+Trial 7 [ZARN]: red small diamond → red
+Trial 8 [PRAX]: purple small circle → small
+Trial 9 [ZARN]: blue small oval → blue
+Trial 10 [PRAX]: orange small oval → small
+Trial 11 [ZARN]: blue small pentagon → blue
+Trial 12 [PRAX]: white large diamond → large
+Trial 13 [ZARN]: yellow large square → yellow
+
+Now answer:
+Trial 14 [PRAX]: orange small oval → ?
+
+Respond with the single answer word only.",small
+task_switch_4_30,4,14,1,VELO,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: green large pentagon → green
+Trial 2 [DREV]: purple small square → small
+Trial 3 [VELO]: orange large square → orange
+Trial 4 [DREV]: white large oval → large
+Trial 5 [VELO]: purple large diamond → purple
+Trial 6 [DREV]: white large hexagon → large
+Trial 7 [VELO]: yellow small oval → yellow
+Trial 8 [DREV]: orange small circle → small
+Trial 9 [VELO]: black small hexagon → black
+Trial 10 [DREV]: black small square → small
+Trial 11 [VELO]: green large hexagon → green
+Trial 12 [DREV]: blue small square → small
+Trial 13 [VELO]: orange small pentagon → orange
+
+Now answer:
+Trial 14 [DREV]: yellow large square → ?
+
+Respond with the single answer word only.",large
+task_switch_4_31,4,14,1,MULF,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: white large star → white
+Trial 2 [TIGL]: purple large pentagon → large
+Trial 3 [MULF]: black large oval → black
+Trial 4 [TIGL]: purple small oval → small
+Trial 5 [MULF]: blue small star → blue
+Trial 6 [TIGL]: black large diamond → large
+Trial 7 [MULF]: green small square → green
+Trial 8 [TIGL]: red small oval → small
+Trial 9 [MULF]: red small hexagon → red
+Trial 10 [TIGL]: orange small star → small
+Trial 11 [MULF]: blue small oval → blue
+Trial 12 [TIGL]: black small star → small
+Trial 13 [MULF]: black large star → black
+
+Now answer:
+Trial 14 [TIGL]: orange small circle → ?
+
+Respond with the single answer word only.",small
+task_switch_4_32,4,14,1,TIGL,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: white large pentagon → white
+Trial 2 [ZARN]: white large oval → large
+Trial 3 [TIGL]: red small triangle → red
+Trial 4 [ZARN]: purple small oval → small
+Trial 5 [TIGL]: white small star → white
+Trial 6 [ZARN]: white large square → large
+Trial 7 [TIGL]: black large oval → black
+Trial 8 [ZARN]: green small hexagon → small
+Trial 9 [TIGL]: purple large hexagon → purple
+Trial 10 [ZARN]: orange large pentagon → large
+Trial 11 [TIGL]: red small circle → red
+Trial 12 [ZARN]: green large pentagon → large
+Trial 13 [TIGL]: red large hexagon → red
+
+Now answer:
+Trial 14 [ZARN]: blue large pentagon → ?
+
+Respond with the single answer word only.",large
+task_switch_4_33,4,14,1,SNOX,MULF,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: orange small diamond → orange
+Trial 2 [MULF]: yellow small star → small
+Trial 3 [SNOX]: blue small star → blue
+Trial 4 [MULF]: blue large triangle → large
+Trial 5 [SNOX]: red large circle → red
+Trial 6 [MULF]: black large hexagon → large
+Trial 7 [SNOX]: purple small oval → purple
+Trial 8 [MULF]: red large hexagon → large
+Trial 9 [SNOX]: white large square → white
+Trial 10 [MULF]: black small diamond → small
+Trial 11 [SNOX]: orange large pentagon → orange
+Trial 12 [MULF]: green large pentagon → large
+Trial 13 [SNOX]: white small oval → white
+
+Now answer:
+Trial 14 [MULF]: blue small star → ?
+
+Respond with the single answer word only.",small
+task_switch_4_34,4,14,1,DREV,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: purple large diamond → purple
+Trial 2 [ZARN]: blue small pentagon → small
+Trial 3 [DREV]: purple small oval → purple
+Trial 4 [ZARN]: white small pentagon → small
+Trial 5 [DREV]: blue large star → blue
+Trial 6 [ZARN]: white large diamond → large
+Trial 7 [DREV]: white large star → white
+Trial 8 [ZARN]: black small circle → small
+Trial 9 [DREV]: green large diamond → green
+Trial 10 [ZARN]: black large hexagon → large
+Trial 11 [DREV]: red small pentagon → red
+Trial 12 [ZARN]: black small diamond → small
+Trial 13 [DREV]: green large hexagon → green
+
+Now answer:
+Trial 14 [ZARN]: white large square → ?
+
+Respond with the single answer word only.",large
+task_switch_4_35,4,14,1,MULF,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: white large star → white
+Trial 2 [TIGL]: green large diamond → large
+Trial 3 [MULF]: white small square → white
+Trial 4 [TIGL]: green small circle → small
+Trial 5 [MULF]: yellow large oval → yellow
+Trial 6 [TIGL]: black large hexagon → large
+Trial 7 [MULF]: red small triangle → red
+Trial 8 [TIGL]: purple small circle → small
+Trial 9 [MULF]: purple large triangle → purple
+Trial 10 [TIGL]: red large circle → large
+Trial 11 [MULF]: red small pentagon → red
+Trial 12 [TIGL]: purple small hexagon → small
+Trial 13 [MULF]: orange small hexagon → orange
+
+Now answer:
+Trial 14 [TIGL]: green small square → ?
+
+Respond with the single answer word only.",small
+task_switch_4_36,4,14,1,VELO,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: purple large square → purple
+Trial 2 [DREV]: yellow small pentagon → small
+Trial 3 [VELO]: orange large diamond → orange
+Trial 4 [DREV]: white small triangle → small
+Trial 5 [VELO]: blue small diamond → blue
+Trial 6 [DREV]: purple large hexagon → large
+Trial 7 [VELO]: purple small oval → purple
+Trial 8 [DREV]: orange small pentagon → small
+Trial 9 [VELO]: white large diamond → white
+Trial 10 [DREV]: purple small pentagon → small
+Trial 11 [VELO]: black large star → black
+Trial 12 [DREV]: red small circle → small
+Trial 13 [VELO]: yellow large hexagon → yellow
+
+Now answer:
+Trial 14 [DREV]: purple large square → ?
+
+Respond with the single answer word only.",large
+task_switch_4_37,4,14,1,MULF,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: black large circle → black
+Trial 2 [TIGL]: white large star → large
+Trial 3 [MULF]: blue small star → blue
+Trial 4 [TIGL]: yellow small oval → small
+Trial 5 [MULF]: orange large circle → orange
+Trial 6 [TIGL]: purple small oval → small
+Trial 7 [MULF]: black large pentagon → black
+Trial 8 [TIGL]: white small triangle → small
+Trial 9 [MULF]: purple small pentagon → purple
+Trial 10 [TIGL]: white large oval → large
+Trial 11 [MULF]: red small triangle → red
+Trial 12 [TIGL]: black small circle → small
+Trial 13 [MULF]: white small star → white
+
+Now answer:
+Trial 14 [TIGL]: orange small square → ?
+
+Respond with the single answer word only.",small
+task_switch_4_38,4,14,1,QIPT,VELO,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: green large pentagon → green
+Trial 2 [VELO]: black large triangle → large
+Trial 3 [QIPT]: purple small pentagon → purple
+Trial 4 [VELO]: purple small square → small
+Trial 5 [QIPT]: white large triangle → white
+Trial 6 [VELO]: white large diamond → large
+Trial 7 [QIPT]: red small diamond → red
+Trial 8 [VELO]: blue large diamond → large
+Trial 9 [QIPT]: purple small circle → purple
+Trial 10 [VELO]: white large star → large
+Trial 11 [QIPT]: green small pentagon → green
+Trial 12 [VELO]: green small circle → small
+Trial 13 [QIPT]: white large oval → white
+
+Now answer:
+Trial 14 [VELO]: blue small diamond → ?
+
+Respond with the single answer word only.",small
+task_switch_4_39,4,14,1,MULF,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: purple large oval → purple
+Trial 2 [TIGL]: white small hexagon → small
+Trial 3 [MULF]: yellow small star → yellow
+Trial 4 [TIGL]: yellow large triangle → large
+Trial 5 [MULF]: white small circle → white
+Trial 6 [TIGL]: purple large diamond → large
+Trial 7 [MULF]: black small pentagon → black
+Trial 8 [TIGL]: black small circle → small
+Trial 9 [MULF]: black small pentagon → black
+Trial 10 [TIGL]: white small hexagon → small
+Trial 11 [MULF]: white large square → white
+Trial 12 [TIGL]: blue small circle → small
+Trial 13 [MULF]: orange small oval → orange
+
+Now answer:
+Trial 14 [TIGL]: orange small circle → ?
+
+Respond with the single answer word only.",small
+task_switch_5_0,5,16,1,DREV,PRAX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: white large hexagon → white
+Trial 2 [PRAX]: orange small circle → small
+Trial 3 [DREV]: green large triangle → green
+Trial 4 [PRAX]: black large oval → large
+Trial 5 [DREV]: green small pentagon → green
+Trial 6 [PRAX]: white small star → small
+Trial 7 [DREV]: blue large circle → blue
+Trial 8 [PRAX]: green large star → large
+Trial 9 [DREV]: orange large star → orange
+Trial 10 [PRAX]: purple large pentagon → large
+Trial 11 [DREV]: white small pentagon → white
+Trial 12 [PRAX]: black small oval → small
+Trial 13 [DREV]: red small triangle → red
+Trial 14 [PRAX]: red small triangle → small
+Trial 15 [DREV]: red large star → red
+
+Now answer:
+Trial 16 [PRAX]: green large hexagon → ?
+
+Respond with the single answer word only.",large
+task_switch_5_1,5,16,1,VELO,MULF,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: red large pentagon → red
+Trial 2 [MULF]: black large oval → large
+Trial 3 [VELO]: blue small square → blue
+Trial 4 [MULF]: orange small diamond → small
+Trial 5 [VELO]: purple small triangle → purple
+Trial 6 [MULF]: purple small circle → small
+Trial 7 [VELO]: green large square → green
+Trial 8 [MULF]: yellow large square → large
+Trial 9 [VELO]: orange small star → orange
+Trial 10 [MULF]: blue large pentagon → large
+Trial 11 [VELO]: blue large triangle → blue
+Trial 12 [MULF]: red small oval → small
+Trial 13 [VELO]: black large star → black
+Trial 14 [MULF]: red large circle → large
+Trial 15 [VELO]: black large triangle → black
+
+Now answer:
+Trial 16 [MULF]: yellow small star → ?
+
+Respond with the single answer word only.",small
+task_switch_5_2,5,16,1,SNOX,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: red small hexagon → red
+Trial 2 [TIGL]: blue large star → large
+Trial 3 [SNOX]: green small hexagon → green
+Trial 4 [TIGL]: blue small diamond → small
+Trial 5 [SNOX]: green large hexagon → green
+Trial 6 [TIGL]: purple small square → small
+Trial 7 [SNOX]: purple large hexagon → purple
+Trial 8 [TIGL]: purple small pentagon → small
+Trial 9 [SNOX]: blue large diamond → blue
+Trial 10 [TIGL]: black large hexagon → large
+Trial 11 [SNOX]: black large hexagon → black
+Trial 12 [TIGL]: blue large pentagon → large
+Trial 13 [SNOX]: green large hexagon → green
+Trial 14 [TIGL]: blue small pentagon → small
+Trial 15 [SNOX]: black small triangle → black
+
+Now answer:
+Trial 16 [TIGL]: black small star → ?
+
+Respond with the single answer word only.",small
+task_switch_5_3,5,16,1,PRAX,MULF,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: blue large star → blue
+Trial 2 [MULF]: green small star → small
+Trial 3 [PRAX]: yellow large star → yellow
+Trial 4 [MULF]: red small circle → small
+Trial 5 [PRAX]: blue large hexagon → blue
+Trial 6 [MULF]: blue large star → large
+Trial 7 [PRAX]: orange large square → orange
+Trial 8 [MULF]: red small oval → small
+Trial 9 [PRAX]: green small hexagon → green
+Trial 10 [MULF]: red small hexagon → small
+Trial 11 [PRAX]: purple large oval → purple
+Trial 12 [MULF]: black large pentagon → large
+Trial 13 [PRAX]: green small triangle → green
+Trial 14 [MULF]: blue large square → large
+Trial 15 [PRAX]: white small circle → white
+
+Now answer:
+Trial 16 [MULF]: white small circle → ?
+
+Respond with the single answer word only.",small
+task_switch_5_4,5,16,1,QIPT,SNOX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: black large hexagon → black
+Trial 2 [SNOX]: black large pentagon → large
+Trial 3 [QIPT]: white large square → white
+Trial 4 [SNOX]: green small circle → small
+Trial 5 [QIPT]: yellow small circle → yellow
+Trial 6 [SNOX]: yellow small diamond → small
+Trial 7 [QIPT]: black small diamond → black
+Trial 8 [SNOX]: white small square → small
+Trial 9 [QIPT]: purple large triangle → purple
+Trial 10 [SNOX]: black large circle → large
+Trial 11 [QIPT]: blue small triangle → blue
+Trial 12 [SNOX]: black large oval → large
+Trial 13 [QIPT]: red large diamond → red
+Trial 14 [SNOX]: yellow large hexagon → large
+Trial 15 [QIPT]: red large circle → red
+
+Now answer:
+Trial 16 [SNOX]: blue large hexagon → ?
+
+Respond with the single answer word only.",large
+task_switch_5_5,5,16,1,PRAX,SNOX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: purple small oval → purple
+Trial 2 [SNOX]: white large oval → large
+Trial 3 [PRAX]: yellow small circle → yellow
+Trial 4 [SNOX]: white large square → large
+Trial 5 [PRAX]: purple large oval → purple
+Trial 6 [SNOX]: blue large pentagon → large
+Trial 7 [PRAX]: black large circle → black
+Trial 8 [SNOX]: green large diamond → large
+Trial 9 [PRAX]: black large oval → black
+Trial 10 [SNOX]: yellow small pentagon → small
+Trial 11 [PRAX]: black small star → black
+Trial 12 [SNOX]: white large pentagon → large
+Trial 13 [PRAX]: black small diamond → black
+Trial 14 [SNOX]: purple small oval → small
+Trial 15 [PRAX]: green small diamond → green
+
+Now answer:
+Trial 16 [SNOX]: green large square → ?
+
+Respond with the single answer word only.",large
+task_switch_5_6,5,16,1,TIGL,MULF,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: purple small diamond → purple
+Trial 2 [MULF]: red small pentagon → small
+Trial 3 [TIGL]: purple large triangle → purple
+Trial 4 [MULF]: green small square → small
+Trial 5 [TIGL]: orange large square → orange
+Trial 6 [MULF]: yellow small diamond → small
+Trial 7 [TIGL]: black large pentagon → black
+Trial 8 [MULF]: orange small star → small
+Trial 9 [TIGL]: green small circle → green
+Trial 10 [MULF]: black large square → large
+Trial 11 [TIGL]: blue small circle → blue
+Trial 12 [MULF]: blue small square → small
+Trial 13 [TIGL]: yellow large triangle → yellow
+Trial 14 [MULF]: purple large oval → large
+Trial 15 [TIGL]: blue small pentagon → blue
+
+Now answer:
+Trial 16 [MULF]: orange small square → ?
+
+Respond with the single answer word only.",small
+task_switch_5_7,5,16,1,MULF,PRAX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: white small diamond → white
+Trial 2 [PRAX]: black large star → large
+Trial 3 [MULF]: green small star → green
+Trial 4 [PRAX]: orange large pentagon → large
+Trial 5 [MULF]: yellow small hexagon → yellow
+Trial 6 [PRAX]: yellow small hexagon → small
+Trial 7 [MULF]: white large oval → white
+Trial 8 [PRAX]: orange small oval → small
+Trial 9 [MULF]: green small square → green
+Trial 10 [PRAX]: blue large pentagon → large
+Trial 11 [MULF]: white small hexagon → white
+Trial 12 [PRAX]: red large circle → large
+Trial 13 [MULF]: green small star → green
+Trial 14 [PRAX]: white large star → large
+Trial 15 [MULF]: orange large circle → orange
+
+Now answer:
+Trial 16 [PRAX]: purple small hexagon → ?
+
+Respond with the single answer word only.",small
+task_switch_5_8,5,16,1,PRAX,SNOX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: yellow large pentagon → yellow
+Trial 2 [SNOX]: white small star → small
+Trial 3 [PRAX]: blue small pentagon → blue
+Trial 4 [SNOX]: white small star → small
+Trial 5 [PRAX]: yellow small star → yellow
+Trial 6 [SNOX]: orange small circle → small
+Trial 7 [PRAX]: red large diamond → red
+Trial 8 [SNOX]: purple large square → large
+Trial 9 [PRAX]: red large star → red
+Trial 10 [SNOX]: orange small circle → small
+Trial 11 [PRAX]: blue large star → blue
+Trial 12 [SNOX]: red large pentagon → large
+Trial 13 [PRAX]: yellow small pentagon → yellow
+Trial 14 [SNOX]: purple large triangle → large
+Trial 15 [PRAX]: white small square → white
+
+Now answer:
+Trial 16 [SNOX]: orange small pentagon → ?
+
+Respond with the single answer word only.",small
+task_switch_5_9,5,16,1,PRAX,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: green large hexagon → green
+Trial 2 [ZARN]: blue small circle → small
+Trial 3 [PRAX]: white small oval → white
+Trial 4 [ZARN]: yellow large square → large
+Trial 5 [PRAX]: orange large hexagon → orange
+Trial 6 [ZARN]: purple large hexagon → large
+Trial 7 [PRAX]: black large hexagon → black
+Trial 8 [ZARN]: green small triangle → small
+Trial 9 [PRAX]: black large triangle → black
+Trial 10 [ZARN]: blue small oval → small
+Trial 11 [PRAX]: black small triangle → black
+Trial 12 [ZARN]: orange small hexagon → small
+Trial 13 [PRAX]: blue small pentagon → blue
+Trial 14 [ZARN]: purple small triangle → small
+Trial 15 [PRAX]: blue large star → blue
+
+Now answer:
+Trial 16 [ZARN]: orange large star → ?
+
+Respond with the single answer word only.",large
+task_switch_5_10,5,16,1,PRAX,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: green small hexagon → green
+Trial 2 [ZARN]: red large star → large
+Trial 3 [PRAX]: yellow small oval → yellow
+Trial 4 [ZARN]: red small pentagon → small
+Trial 5 [PRAX]: blue small hexagon → blue
+Trial 6 [ZARN]: black large oval → large
+Trial 7 [PRAX]: orange large oval → orange
+Trial 8 [ZARN]: green small oval → small
+Trial 9 [PRAX]: black large triangle → black
+Trial 10 [ZARN]: orange small hexagon → small
+Trial 11 [PRAX]: white small hexagon → white
+Trial 12 [ZARN]: orange small oval → small
+Trial 13 [PRAX]: purple small triangle → purple
+Trial 14 [ZARN]: red large square → large
+Trial 15 [PRAX]: blue small circle → blue
+
+Now answer:
+Trial 16 [ZARN]: yellow large circle → ?
+
+Respond with the single answer word only.",large
+task_switch_5_11,5,16,1,VELO,SNOX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: green small star → green
+Trial 2 [SNOX]: yellow small oval → small
+Trial 3 [VELO]: blue large hexagon → blue
+Trial 4 [SNOX]: red large circle → large
+Trial 5 [VELO]: orange large triangle → orange
+Trial 6 [SNOX]: white small pentagon → small
+Trial 7 [VELO]: white large square → white
+Trial 8 [SNOX]: blue small triangle → small
+Trial 9 [VELO]: purple small triangle → purple
+Trial 10 [SNOX]: purple small triangle → small
+Trial 11 [VELO]: purple large triangle → purple
+Trial 12 [SNOX]: red large triangle → large
+Trial 13 [VELO]: red small star → red
+Trial 14 [SNOX]: white small pentagon → small
+Trial 15 [VELO]: green large pentagon → green
+
+Now answer:
+Trial 16 [SNOX]: purple large square → ?
+
+Respond with the single answer word only.",large
+task_switch_5_12,5,16,1,ZARN,VELO,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: yellow small oval → yellow
+Trial 2 [VELO]: white small star → small
+Trial 3 [ZARN]: red large oval → red
+Trial 4 [VELO]: white small oval → small
+Trial 5 [ZARN]: red large diamond → red
+Trial 6 [VELO]: red large square → large
+Trial 7 [ZARN]: yellow small star → yellow
+Trial 8 [VELO]: white large square → large
+Trial 9 [ZARN]: yellow small pentagon → yellow
+Trial 10 [VELO]: green small hexagon → small
+Trial 11 [ZARN]: black small circle → black
+Trial 12 [VELO]: black large triangle → large
+Trial 13 [ZARN]: red small oval → red
+Trial 14 [VELO]: purple large hexagon → large
+Trial 15 [ZARN]: orange small star → orange
+
+Now answer:
+Trial 16 [VELO]: red small square → ?
+
+Respond with the single answer word only.",small
+task_switch_5_13,5,16,1,DREV,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: white small triangle → white
+Trial 2 [ZARN]: purple large diamond → large
+Trial 3 [DREV]: orange large star → orange
+Trial 4 [ZARN]: black large diamond → large
+Trial 5 [DREV]: orange large diamond → orange
+Trial 6 [ZARN]: black large circle → large
+Trial 7 [DREV]: green small oval → green
+Trial 8 [ZARN]: red small triangle → small
+Trial 9 [DREV]: white large hexagon → white
+Trial 10 [ZARN]: blue small circle → small
+Trial 11 [DREV]: black small pentagon → black
+Trial 12 [ZARN]: white large hexagon → large
+Trial 13 [DREV]: green small square → green
+Trial 14 [ZARN]: black large diamond → large
+Trial 15 [DREV]: black small diamond → black
+
+Now answer:
+Trial 16 [ZARN]: red large pentagon → ?
+
+Respond with the single answer word only.",large
+task_switch_5_14,5,16,1,MULF,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: purple small diamond → purple
+Trial 2 [ZARN]: black large circle → large
+Trial 3 [MULF]: purple large diamond → purple
+Trial 4 [ZARN]: red small hexagon → small
+Trial 5 [MULF]: blue large oval → blue
+Trial 6 [ZARN]: green small triangle → small
+Trial 7 [MULF]: blue small square → blue
+Trial 8 [ZARN]: green large diamond → large
+Trial 9 [MULF]: purple small circle → purple
+Trial 10 [ZARN]: purple large circle → large
+Trial 11 [MULF]: white small pentagon → white
+Trial 12 [ZARN]: white large star → large
+Trial 13 [MULF]: blue large oval → blue
+Trial 14 [ZARN]: orange small diamond → small
+Trial 15 [MULF]: red large hexagon → red
+
+Now answer:
+Trial 16 [ZARN]: black large circle → ?
+
+Respond with the single answer word only.",large
+task_switch_5_15,5,16,1,TIGL,VELO,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: orange small circle → orange
+Trial 2 [VELO]: yellow large square → large
+Trial 3 [TIGL]: yellow small triangle → yellow
+Trial 4 [VELO]: orange large square → large
+Trial 5 [TIGL]: blue small oval → blue
+Trial 6 [VELO]: white small pentagon → small
+Trial 7 [TIGL]: purple small square → purple
+Trial 8 [VELO]: black small pentagon → small
+Trial 9 [TIGL]: red large diamond → red
+Trial 10 [VELO]: blue large square → large
+Trial 11 [TIGL]: black small square → black
+Trial 12 [VELO]: red small hexagon → small
+Trial 13 [TIGL]: orange small triangle → orange
+Trial 14 [VELO]: red large circle → large
+Trial 15 [TIGL]: purple large square → purple
+
+Now answer:
+Trial 16 [VELO]: blue small circle → ?
+
+Respond with the single answer word only.",small
+task_switch_5_16,5,16,1,DREV,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: white large square → white
+Trial 2 [TIGL]: white small circle → small
+Trial 3 [DREV]: black large oval → black
+Trial 4 [TIGL]: white small pentagon → small
+Trial 5 [DREV]: red large pentagon → red
+Trial 6 [TIGL]: yellow small square → small
+Trial 7 [DREV]: red small diamond → red
+Trial 8 [TIGL]: green large pentagon → large
+Trial 9 [DREV]: white large oval → white
+Trial 10 [TIGL]: green small triangle → small
+Trial 11 [DREV]: red small triangle → red
+Trial 12 [TIGL]: purple large pentagon → large
+Trial 13 [DREV]: purple small triangle → purple
+Trial 14 [TIGL]: black large pentagon → large
+Trial 15 [DREV]: purple large circle → purple
+
+Now answer:
+Trial 16 [TIGL]: green small diamond → ?
+
+Respond with the single answer word only.",small
+task_switch_5_17,5,16,1,ZARN,MULF,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: orange small diamond → orange
+Trial 2 [MULF]: yellow small pentagon → small
+Trial 3 [ZARN]: yellow large oval → yellow
+Trial 4 [MULF]: orange large star → large
+Trial 5 [ZARN]: white large triangle → white
+Trial 6 [MULF]: blue large circle → large
+Trial 7 [ZARN]: black small circle → black
+Trial 8 [MULF]: yellow small oval → small
+Trial 9 [ZARN]: yellow small oval → yellow
+Trial 10 [MULF]: orange large diamond → large
+Trial 11 [ZARN]: white small circle → white
+Trial 12 [MULF]: orange small square → small
+Trial 13 [ZARN]: orange small square → orange
+Trial 14 [MULF]: green large oval → large
+Trial 15 [ZARN]: yellow large circle → yellow
+
+Now answer:
+Trial 16 [MULF]: red small diamond → ?
+
+Respond with the single answer word only.",small
+task_switch_5_18,5,16,1,DREV,VELO,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: yellow large triangle → yellow
+Trial 2 [VELO]: orange small triangle → small
+Trial 3 [DREV]: yellow small triangle → yellow
+Trial 4 [VELO]: purple small circle → small
+Trial 5 [DREV]: green large square → green
+Trial 6 [VELO]: orange small star → small
+Trial 7 [DREV]: black small pentagon → black
+Trial 8 [VELO]: orange small hexagon → small
+Trial 9 [DREV]: blue small triangle → blue
+Trial 10 [VELO]: green small diamond → small
+Trial 11 [DREV]: white large pentagon → white
+Trial 12 [VELO]: white small circle → small
+Trial 13 [DREV]: yellow large triangle → yellow
+Trial 14 [VELO]: orange small circle → small
+Trial 15 [DREV]: purple small oval → purple
+
+Now answer:
+Trial 16 [VELO]: yellow small oval → ?
+
+Respond with the single answer word only.",small
+task_switch_5_19,5,16,1,VELO,PRAX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: white large oval → white
+Trial 2 [PRAX]: black small pentagon → small
+Trial 3 [VELO]: orange large oval → orange
+Trial 4 [PRAX]: black large hexagon → large
+Trial 5 [VELO]: red small diamond → red
+Trial 6 [PRAX]: yellow large diamond → large
+Trial 7 [VELO]: white small star → white
+Trial 8 [PRAX]: white large triangle → large
+Trial 9 [VELO]: orange large square → orange
+Trial 10 [PRAX]: green small star → small
+Trial 11 [VELO]: black large diamond → black
+Trial 12 [PRAX]: red large pentagon → large
+Trial 13 [VELO]: white large oval → white
+Trial 14 [PRAX]: white large pentagon → large
+Trial 15 [VELO]: black large star → black
+
+Now answer:
+Trial 16 [PRAX]: white small triangle → ?
+
+Respond with the single answer word only.",small
+task_switch_5_20,5,16,1,PRAX,VELO,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: purple small pentagon → purple
+Trial 2 [VELO]: blue large square → large
+Trial 3 [PRAX]: purple small square → purple
+Trial 4 [VELO]: blue small pentagon → small
+Trial 5 [PRAX]: red small pentagon → red
+Trial 6 [VELO]: yellow large star → large
+Trial 7 [PRAX]: purple large diamond → purple
+Trial 8 [VELO]: green large circle → large
+Trial 9 [PRAX]: purple large pentagon → purple
+Trial 10 [VELO]: white large circle → large
+Trial 11 [PRAX]: black small hexagon → black
+Trial 12 [VELO]: yellow small diamond → small
+Trial 13 [PRAX]: black small oval → black
+Trial 14 [VELO]: black large square → large
+Trial 15 [PRAX]: orange small hexagon → orange
+
+Now answer:
+Trial 16 [VELO]: white small oval → ?
+
+Respond with the single answer word only.",small
+task_switch_5_21,5,16,1,PRAX,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: red large triangle → red
+Trial 2 [TIGL]: green large circle → large
+Trial 3 [PRAX]: black large pentagon → black
+Trial 4 [TIGL]: yellow large hexagon → large
+Trial 5 [PRAX]: white large pentagon → white
+Trial 6 [TIGL]: red small triangle → small
+Trial 7 [PRAX]: green large hexagon → green
+Trial 8 [TIGL]: white small hexagon → small
+Trial 9 [PRAX]: blue large diamond → blue
+Trial 10 [TIGL]: black small pentagon → small
+Trial 11 [PRAX]: black large square → black
+Trial 12 [TIGL]: green small triangle → small
+Trial 13 [PRAX]: red large circle → red
+Trial 14 [TIGL]: green small square → small
+Trial 15 [PRAX]: white large diamond → white
+
+Now answer:
+Trial 16 [TIGL]: yellow large square → ?
+
+Respond with the single answer word only.",large
+task_switch_5_22,5,16,1,PRAX,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: orange small triangle → orange
+Trial 2 [ZARN]: orange large hexagon → large
+Trial 3 [PRAX]: green small triangle → green
+Trial 4 [ZARN]: white large square → large
+Trial 5 [PRAX]: white small triangle → white
+Trial 6 [ZARN]: yellow large hexagon → large
+Trial 7 [PRAX]: black small star → black
+Trial 8 [ZARN]: yellow large star → large
+Trial 9 [PRAX]: yellow small triangle → yellow
+Trial 10 [ZARN]: black small hexagon → small
+Trial 11 [PRAX]: yellow large oval → yellow
+Trial 12 [ZARN]: black large circle → large
+Trial 13 [PRAX]: blue large oval → blue
+Trial 14 [ZARN]: orange large hexagon → large
+Trial 15 [PRAX]: green large diamond → green
+
+Now answer:
+Trial 16 [ZARN]: green large oval → ?
+
+Respond with the single answer word only.",large
+task_switch_5_23,5,16,1,TIGL,SNOX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: green small hexagon → green
+Trial 2 [SNOX]: red small triangle → small
+Trial 3 [TIGL]: purple large square → purple
+Trial 4 [SNOX]: yellow large hexagon → large
+Trial 5 [TIGL]: blue large square → blue
+Trial 6 [SNOX]: blue large hexagon → large
+Trial 7 [TIGL]: black small star → black
+Trial 8 [SNOX]: yellow small oval → small
+Trial 9 [TIGL]: red small oval → red
+Trial 10 [SNOX]: white large hexagon → large
+Trial 11 [TIGL]: yellow large circle → yellow
+Trial 12 [SNOX]: red large square → large
+Trial 13 [TIGL]: green large oval → green
+Trial 14 [SNOX]: black large square → large
+Trial 15 [TIGL]: blue small oval → blue
+
+Now answer:
+Trial 16 [SNOX]: green large star → ?
+
+Respond with the single answer word only.",large
+task_switch_5_24,5,16,1,QIPT,VELO,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule QIPT: respond with the COLOR of the shape
+Rule VELO: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [QIPT]: red small triangle → red
+Trial 2 [VELO]: purple small hexagon → small
+Trial 3 [QIPT]: green small circle → green
+Trial 4 [VELO]: purple small oval → small
+Trial 5 [QIPT]: orange small diamond → orange
+Trial 6 [VELO]: red small oval → small
+Trial 7 [QIPT]: red small hexagon → red
+Trial 8 [VELO]: purple large circle → large
+Trial 9 [QIPT]: red small hexagon → red
+Trial 10 [VELO]: yellow small pentagon → small
+Trial 11 [QIPT]: yellow small square → yellow
+Trial 12 [VELO]: red large circle → large
+Trial 13 [QIPT]: red large diamond → red
+Trial 14 [VELO]: blue small square → small
+Trial 15 [QIPT]: green small circle → green
+
+Now answer:
+Trial 16 [VELO]: white small pentagon → ?
+
+Respond with the single answer word only.",small
+task_switch_5_25,5,16,1,SNOX,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: yellow small hexagon → yellow
+Trial 2 [DREV]: white small diamond → small
+Trial 3 [SNOX]: yellow small pentagon → yellow
+Trial 4 [DREV]: orange small circle → small
+Trial 5 [SNOX]: white large circle → white
+Trial 6 [DREV]: white small oval → small
+Trial 7 [SNOX]: yellow small star → yellow
+Trial 8 [DREV]: orange small square → small
+Trial 9 [SNOX]: yellow large star → yellow
+Trial 10 [DREV]: black small triangle → small
+Trial 11 [SNOX]: purple small pentagon → purple
+Trial 12 [DREV]: white small pentagon → small
+Trial 13 [SNOX]: green large oval → green
+Trial 14 [DREV]: blue large circle → large
+Trial 15 [SNOX]: black large diamond → black
+
+Now answer:
+Trial 16 [DREV]: red small circle → ?
+
+Respond with the single answer word only.",small
+task_switch_5_26,5,16,1,VELO,QIPT,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: yellow large diamond → yellow
+Trial 2 [QIPT]: blue small triangle → small
+Trial 3 [VELO]: orange large star → orange
+Trial 4 [QIPT]: yellow small hexagon → small
+Trial 5 [VELO]: yellow small diamond → yellow
+Trial 6 [QIPT]: black large triangle → large
+Trial 7 [VELO]: purple large circle → purple
+Trial 8 [QIPT]: white large circle → large
+Trial 9 [VELO]: yellow large pentagon → yellow
+Trial 10 [QIPT]: yellow small circle → small
+Trial 11 [VELO]: yellow small hexagon → yellow
+Trial 12 [QIPT]: orange small oval → small
+Trial 13 [VELO]: red small oval → red
+Trial 14 [QIPT]: blue small circle → small
+Trial 15 [VELO]: green small triangle → green
+
+Now answer:
+Trial 16 [QIPT]: blue small diamond → ?
+
+Respond with the single answer word only.",small
+task_switch_5_27,5,16,1,MULF,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: blue large oval → blue
+Trial 2 [DREV]: purple small diamond → small
+Trial 3 [MULF]: yellow large triangle → yellow
+Trial 4 [DREV]: yellow large star → large
+Trial 5 [MULF]: black small star → black
+Trial 6 [DREV]: black small pentagon → small
+Trial 7 [MULF]: white large triangle → white
+Trial 8 [DREV]: black large hexagon → large
+Trial 9 [MULF]: white small oval → white
+Trial 10 [DREV]: red large hexagon → large
+Trial 11 [MULF]: blue large triangle → blue
+Trial 12 [DREV]: green large hexagon → large
+Trial 13 [MULF]: black large oval → black
+Trial 14 [DREV]: purple large oval → large
+Trial 15 [MULF]: blue large triangle → blue
+
+Now answer:
+Trial 16 [DREV]: black small triangle → ?
+
+Respond with the single answer word only.",small
+task_switch_5_28,5,16,1,MULF,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule MULF: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [MULF]: red large oval → red
+Trial 2 [ZARN]: white large hexagon → large
+Trial 3 [MULF]: orange large oval → orange
+Trial 4 [ZARN]: purple small hexagon → small
+Trial 5 [MULF]: red small hexagon → red
+Trial 6 [ZARN]: green small hexagon → small
+Trial 7 [MULF]: purple large oval → purple
+Trial 8 [ZARN]: orange small hexagon → small
+Trial 9 [MULF]: white small diamond → white
+Trial 10 [ZARN]: black small pentagon → small
+Trial 11 [MULF]: red small star → red
+Trial 12 [ZARN]: black small star → small
+Trial 13 [MULF]: yellow small circle → yellow
+Trial 14 [ZARN]: blue small hexagon → small
+Trial 15 [MULF]: white small diamond → white
+
+Now answer:
+Trial 16 [ZARN]: white small hexagon → ?
+
+Respond with the single answer word only.",small
+task_switch_5_29,5,16,1,DREV,SNOX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: purple large star → purple
+Trial 2 [SNOX]: white small square → small
+Trial 3 [DREV]: orange small star → orange
+Trial 4 [SNOX]: yellow large star → large
+Trial 5 [DREV]: red small oval → red
+Trial 6 [SNOX]: red small square → small
+Trial 7 [DREV]: white large star → white
+Trial 8 [SNOX]: white small triangle → small
+Trial 9 [DREV]: orange small triangle → orange
+Trial 10 [SNOX]: yellow large triangle → large
+Trial 11 [DREV]: blue large diamond → blue
+Trial 12 [SNOX]: green small circle → small
+Trial 13 [DREV]: green small star → green
+Trial 14 [SNOX]: white large square → large
+Trial 15 [DREV]: green small star → green
+
+Now answer:
+Trial 16 [SNOX]: blue large square → ?
+
+Respond with the single answer word only.",large
+task_switch_5_30,5,16,1,DREV,ZARN,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule ZARN: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: orange small diamond → orange
+Trial 2 [ZARN]: black large square → large
+Trial 3 [DREV]: red small star → red
+Trial 4 [ZARN]: red small square → small
+Trial 5 [DREV]: yellow small hexagon → yellow
+Trial 6 [ZARN]: purple large oval → large
+Trial 7 [DREV]: orange large pentagon → orange
+Trial 8 [ZARN]: orange large pentagon → large
+Trial 9 [DREV]: yellow large hexagon → yellow
+Trial 10 [ZARN]: white small pentagon → small
+Trial 11 [DREV]: orange small circle → orange
+Trial 12 [ZARN]: black large triangle → large
+Trial 13 [DREV]: red small star → red
+Trial 14 [ZARN]: yellow large oval → large
+Trial 15 [DREV]: black large diamond → black
+
+Now answer:
+Trial 16 [ZARN]: red large circle → ?
+
+Respond with the single answer word only.",large
+task_switch_5_31,5,16,1,SNOX,TIGL,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule SNOX: respond with the COLOR of the shape
+Rule TIGL: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [SNOX]: red large oval → red
+Trial 2 [TIGL]: yellow large hexagon → large
+Trial 3 [SNOX]: blue large hexagon → blue
+Trial 4 [TIGL]: black small hexagon → small
+Trial 5 [SNOX]: purple small triangle → purple
+Trial 6 [TIGL]: red small oval → small
+Trial 7 [SNOX]: blue large oval → blue
+Trial 8 [TIGL]: green large square → large
+Trial 9 [SNOX]: black small diamond → black
+Trial 10 [TIGL]: yellow small square → small
+Trial 11 [SNOX]: blue large circle → blue
+Trial 12 [TIGL]: green large hexagon → large
+Trial 13 [SNOX]: purple small star → purple
+Trial 14 [TIGL]: black small triangle → small
+Trial 15 [SNOX]: black small pentagon → black
+
+Now answer:
+Trial 16 [TIGL]: yellow small pentagon → ?
+
+Respond with the single answer word only.",small
+task_switch_5_32,5,16,1,TIGL,SNOX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule TIGL: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [TIGL]: white large diamond → white
+Trial 2 [SNOX]: yellow large square → large
+Trial 3 [TIGL]: purple small square → purple
+Trial 4 [SNOX]: blue large diamond → large
+Trial 5 [TIGL]: blue large triangle → blue
+Trial 6 [SNOX]: orange large circle → large
+Trial 7 [TIGL]: purple small diamond → purple
+Trial 8 [SNOX]: white large pentagon → large
+Trial 9 [TIGL]: orange small diamond → orange
+Trial 10 [SNOX]: blue large circle → large
+Trial 11 [TIGL]: black large triangle → black
+Trial 12 [SNOX]: purple small oval → small
+Trial 13 [TIGL]: black small star → black
+Trial 14 [SNOX]: green small pentagon → small
+Trial 15 [TIGL]: purple small star → purple
+
+Now answer:
+Trial 16 [SNOX]: black small oval → ?
+
+Respond with the single answer word only.",small
+task_switch_5_33,5,16,1,DREV,SNOX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule SNOX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: white small pentagon → white
+Trial 2 [SNOX]: green small diamond → small
+Trial 3 [DREV]: red small oval → red
+Trial 4 [SNOX]: white large triangle → large
+Trial 5 [DREV]: red large pentagon → red
+Trial 6 [SNOX]: white large pentagon → large
+Trial 7 [DREV]: white large square → white
+Trial 8 [SNOX]: purple large diamond → large
+Trial 9 [DREV]: white small triangle → white
+Trial 10 [SNOX]: orange small star → small
+Trial 11 [DREV]: black small triangle → black
+Trial 12 [SNOX]: black large star → large
+Trial 13 [DREV]: green small diamond → green
+Trial 14 [SNOX]: yellow small pentagon → small
+Trial 15 [DREV]: blue small hexagon → blue
+
+Now answer:
+Trial 16 [SNOX]: white small circle → ?
+
+Respond with the single answer word only.",small
+task_switch_5_34,5,16,1,VELO,QIPT,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: black small circle → black
+Trial 2 [QIPT]: blue large hexagon → large
+Trial 3 [VELO]: green large diamond → green
+Trial 4 [QIPT]: red small diamond → small
+Trial 5 [VELO]: white large star → white
+Trial 6 [QIPT]: green large square → large
+Trial 7 [VELO]: black large star → black
+Trial 8 [QIPT]: black large circle → large
+Trial 9 [VELO]: blue small square → blue
+Trial 10 [QIPT]: blue large diamond → large
+Trial 11 [VELO]: red large star → red
+Trial 12 [QIPT]: blue small hexagon → small
+Trial 13 [VELO]: black large star → black
+Trial 14 [QIPT]: green small pentagon → small
+Trial 15 [VELO]: blue small hexagon → blue
+
+Now answer:
+Trial 16 [QIPT]: red large oval → ?
+
+Respond with the single answer word only.",large
+task_switch_5_35,5,16,1,VELO,DREV,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule VELO: respond with the COLOR of the shape
+Rule DREV: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [VELO]: blue small square → blue
+Trial 2 [DREV]: green small circle → small
+Trial 3 [VELO]: black large square → black
+Trial 4 [DREV]: red small diamond → small
+Trial 5 [VELO]: green small star → green
+Trial 6 [DREV]: red small square → small
+Trial 7 [VELO]: purple large triangle → purple
+Trial 8 [DREV]: white small diamond → small
+Trial 9 [VELO]: purple small star → purple
+Trial 10 [DREV]: black small oval → small
+Trial 11 [VELO]: orange large diamond → orange
+Trial 12 [DREV]: blue small diamond → small
+Trial 13 [VELO]: red small triangle → red
+Trial 14 [DREV]: purple small triangle → small
+Trial 15 [VELO]: yellow large star → yellow
+
+Now answer:
+Trial 16 [DREV]: green large square → ?
+
+Respond with the single answer word only.",large
+task_switch_5_36,5,16,1,DREV,QIPT,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: white small hexagon → white
+Trial 2 [QIPT]: black small star → small
+Trial 3 [DREV]: white small diamond → white
+Trial 4 [QIPT]: blue large diamond → large
+Trial 5 [DREV]: orange small hexagon → orange
+Trial 6 [QIPT]: green large hexagon → large
+Trial 7 [DREV]: white small diamond → white
+Trial 8 [QIPT]: blue large square → large
+Trial 9 [DREV]: blue large square → blue
+Trial 10 [QIPT]: orange small pentagon → small
+Trial 11 [DREV]: orange large triangle → orange
+Trial 12 [QIPT]: yellow large circle → large
+Trial 13 [DREV]: blue large diamond → blue
+Trial 14 [QIPT]: white small square → small
+Trial 15 [DREV]: green large oval → green
+
+Now answer:
+Trial 16 [QIPT]: blue large star → ?
+
+Respond with the single answer word only.",large
+task_switch_5_37,5,16,1,DREV,PRAX,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule DREV: respond with the COLOR of the shape
+Rule PRAX: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [DREV]: blue small triangle → blue
+Trial 2 [PRAX]: orange large triangle → large
+Trial 3 [DREV]: orange large oval → orange
+Trial 4 [PRAX]: green large circle → large
+Trial 5 [DREV]: green small triangle → green
+Trial 6 [PRAX]: white large circle → large
+Trial 7 [DREV]: orange small hexagon → orange
+Trial 8 [PRAX]: black small oval → small
+Trial 9 [DREV]: orange large star → orange
+Trial 10 [PRAX]: purple large diamond → large
+Trial 11 [DREV]: purple small star → purple
+Trial 12 [PRAX]: white large square → large
+Trial 13 [DREV]: blue small diamond → blue
+Trial 14 [PRAX]: blue small circle → small
+Trial 15 [DREV]: blue large oval → blue
+
+Now answer:
+Trial 16 [PRAX]: red large triangle → ?
+
+Respond with the single answer word only.",large
+task_switch_5_38,5,16,1,PRAX,MULF,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule PRAX: respond with the COLOR of the shape
+Rule MULF: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [PRAX]: blue large circle → blue
+Trial 2 [MULF]: yellow small hexagon → small
+Trial 3 [PRAX]: orange small circle → orange
+Trial 4 [MULF]: black small diamond → small
+Trial 5 [PRAX]: green small pentagon → green
+Trial 6 [MULF]: green large circle → large
+Trial 7 [PRAX]: white large hexagon → white
+Trial 8 [MULF]: green large square → large
+Trial 9 [PRAX]: orange small square → orange
+Trial 10 [MULF]: purple large oval → large
+Trial 11 [PRAX]: purple large diamond → purple
+Trial 12 [MULF]: red large diamond → large
+Trial 13 [PRAX]: purple small oval → purple
+Trial 14 [MULF]: black small pentagon → small
+Trial 15 [PRAX]: red large pentagon → red
+
+Now answer:
+Trial 16 [MULF]: purple large square → ?
+
+Respond with the single answer word only.",large
+task_switch_5_39,5,16,1,ZARN,QIPT,True,B,"You must follow two alternating rules. The cue in brackets tells you which rule is active.
+
+Rule ZARN: respond with the COLOR of the shape
+Rule QIPT: respond with the SIZE of the shape
+
+Demonstration (with answers):
+Trial 1 [ZARN]: green large pentagon → green
+Trial 2 [QIPT]: red small hexagon → small
+Trial 3 [ZARN]: black small square → black
+Trial 4 [QIPT]: green large square → large
+Trial 5 [ZARN]: black small triangle → black
+Trial 6 [QIPT]: purple small oval → small
+Trial 7 [ZARN]: white large star → white
+Trial 8 [QIPT]: orange large triangle → large
+Trial 9 [ZARN]: purple small oval → purple
+Trial 10 [QIPT]: black small triangle → small
+Trial 11 [ZARN]: orange large circle → orange
+Trial 12 [QIPT]: orange small square → small
+Trial 13 [ZARN]: yellow large circle → yellow
+Trial 14 [QIPT]: green large hexagon → large
+Trial 15 [ZARN]: orange small triangle → orange
+
+Now answer:
+Trial 16 [QIPT]: yellow large star → ?
+
+Respond with the single answer word only.",large

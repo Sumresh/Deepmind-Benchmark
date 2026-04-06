@@ -1,0 +1,4201 @@
+id,difficulty,target_shape,n_habit_trials,prompt,answer
+rule_override_1_0,1,square,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_1,1,star,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_2,1,diamond,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_3,1,square,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_4,1,square,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_5,1,hexagon,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_6,1,circle,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_7,1,diamond,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_8,1,circle,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_9,1,diamond,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_10,1,hexagon,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_11,1,oval,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_12,1,star,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_13,1,circle,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_14,1,triangle,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_15,1,hexagon,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=triangle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_16,1,star,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_17,1,diamond,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_18,1,pentagon,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_19,1,square,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_20,1,square,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_21,1,pentagon,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_22,1,star,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_23,1,circle,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_24,1,oval,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_25,1,square,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_26,1,square,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_27,1,star,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_28,1,pentagon,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_29,1,diamond,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_30,1,square,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_31,1,diamond,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_32,1,star,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_33,1,diamond,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_34,1,square,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_35,1,star,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_36,1,pentagon,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_37,1,pentagon,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=triangle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_38,1,diamond,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_1_39,1,star,2,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 3: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_0,2,square,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_1,2,triangle,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_2,2,diamond,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_3,2,hexagon,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_4,2,diamond,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=triangle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_5,2,circle,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_6,2,circle,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_7,2,hexagon,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_8,2,diamond,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_9,2,pentagon,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_10,2,oval,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_11,2,oval,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=triangle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_12,2,triangle,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_13,2,star,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_14,2,hexagon,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_15,2,pentagon,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_16,2,oval,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_17,2,circle,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_18,2,triangle,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_19,2,hexagon,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_20,2,hexagon,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_21,2,oval,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=triangle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_22,2,circle,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_23,2,square,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_24,2,star,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_25,2,pentagon,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=triangle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_26,2,hexagon,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_27,2,circle,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_28,2,star,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_29,2,triangle,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_30,2,star,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_31,2,diamond,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=triangle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_32,2,triangle,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_33,2,circle,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_34,2,oval,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_35,2,pentagon,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_36,2,star,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_37,2,diamond,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_38,2,square,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_2_39,2,square,4,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 5: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_0,3,triangle,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=hexagon → Response=skip
+Trial 5: Shape=triangle → Response=press
+Trial 6: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_1,3,triangle,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=pentagon → Response=skip
+Trial 5: Shape=triangle → Response=press
+Trial 6: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_2,3,hexagon,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=hexagon → Response=press
+Trial 6: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_3,3,diamond,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=triangle → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_4,3,pentagon,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_5,3,square,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=triangle → Response=skip
+Trial 5: Shape=square → Response=press
+Trial 6: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_6,3,pentagon,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_7,3,diamond,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=square → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_8,3,square,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=hexagon → Response=skip
+Trial 5: Shape=square → Response=press
+Trial 6: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_9,3,diamond,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=circle → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_10,3,pentagon,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_11,3,star,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=star → Response=press
+Trial 6: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_12,3,triangle,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=pentagon → Response=skip
+Trial 5: Shape=triangle → Response=press
+Trial 6: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_13,3,oval,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=hexagon → Response=skip
+Trial 5: Shape=oval → Response=press
+Trial 6: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_14,3,hexagon,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=circle → Response=skip
+Trial 5: Shape=hexagon → Response=press
+Trial 6: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_15,3,hexagon,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=hexagon → Response=press
+Trial 6: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_16,3,oval,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=pentagon → Response=skip
+Trial 5: Shape=oval → Response=press
+Trial 6: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_17,3,square,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=square → Response=press
+Trial 6: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_18,3,pentagon,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_19,3,diamond,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=square → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_20,3,oval,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=oval → Response=press
+Trial 6: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_21,3,star,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=square → Response=skip
+Trial 5: Shape=star → Response=press
+Trial 6: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_22,3,square,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=square → Response=press
+Trial 6: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_23,3,square,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=hexagon → Response=skip
+Trial 5: Shape=square → Response=press
+Trial 6: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_24,3,circle,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_25,3,diamond,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_26,3,oval,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=hexagon → Response=skip
+Trial 5: Shape=oval → Response=press
+Trial 6: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_27,3,circle,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_28,3,hexagon,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=hexagon → Response=press
+Trial 6: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_29,3,oval,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=oval → Response=press
+Trial 6: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_30,3,oval,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=square → Response=skip
+Trial 5: Shape=oval → Response=press
+Trial 6: Shape=triangle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_31,3,diamond,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=pentagon → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_32,3,circle,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_33,3,circle,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_34,3,triangle,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=pentagon → Response=skip
+Trial 5: Shape=triangle → Response=press
+Trial 6: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_35,3,triangle,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=pentagon → Response=skip
+Trial 5: Shape=triangle → Response=press
+Trial 6: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_36,3,diamond,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=circle → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_37,3,diamond,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=pentagon → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_38,3,square,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=hexagon → Response=skip
+Trial 5: Shape=square → Response=press
+Trial 6: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_3_39,3,pentagon,6,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=square → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 7: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_0,4,pentagon,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=triangle → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=diamond → Response=skip
+Trial 7: Shape=pentagon → Response=press
+Trial 8: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_1,4,star,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=triangle → Response=skip
+Trial 5: Shape=star → Response=press
+Trial 6: Shape=oval → Response=skip
+Trial 7: Shape=star → Response=press
+Trial 8: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_2,4,circle,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=pentagon → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=pentagon → Response=skip
+Trial 7: Shape=circle → Response=press
+Trial 8: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_3,4,square,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=triangle → Response=skip
+Trial 5: Shape=square → Response=press
+Trial 6: Shape=pentagon → Response=skip
+Trial 7: Shape=square → Response=press
+Trial 8: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_4,4,triangle,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=circle → Response=skip
+Trial 5: Shape=triangle → Response=press
+Trial 6: Shape=square → Response=skip
+Trial 7: Shape=triangle → Response=press
+Trial 8: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_5,4,star,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=star → Response=press
+Trial 6: Shape=oval → Response=skip
+Trial 7: Shape=star → Response=press
+Trial 8: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_6,4,star,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=star → Response=press
+Trial 6: Shape=hexagon → Response=skip
+Trial 7: Shape=star → Response=press
+Trial 8: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_7,4,circle,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=pentagon → Response=skip
+Trial 7: Shape=circle → Response=press
+Trial 8: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_8,4,square,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=square → Response=press
+Trial 6: Shape=circle → Response=skip
+Trial 7: Shape=square → Response=press
+Trial 8: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_9,4,triangle,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=triangle → Response=press
+Trial 6: Shape=pentagon → Response=skip
+Trial 7: Shape=triangle → Response=press
+Trial 8: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_10,4,pentagon,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=hexagon → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=hexagon → Response=skip
+Trial 7: Shape=pentagon → Response=press
+Trial 8: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_11,4,star,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=star → Response=press
+Trial 6: Shape=triangle → Response=skip
+Trial 7: Shape=star → Response=press
+Trial 8: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_12,4,circle,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=hexagon → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=star → Response=skip
+Trial 7: Shape=circle → Response=press
+Trial 8: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_13,4,star,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=circle → Response=skip
+Trial 5: Shape=star → Response=press
+Trial 6: Shape=triangle → Response=skip
+Trial 7: Shape=star → Response=press
+Trial 8: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_14,4,triangle,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=triangle → Response=press
+Trial 6: Shape=square → Response=skip
+Trial 7: Shape=triangle → Response=press
+Trial 8: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_15,4,oval,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=pentagon → Response=skip
+Trial 5: Shape=oval → Response=press
+Trial 6: Shape=diamond → Response=skip
+Trial 7: Shape=oval → Response=press
+Trial 8: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_16,4,circle,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=square → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=hexagon → Response=skip
+Trial 7: Shape=circle → Response=press
+Trial 8: Shape=triangle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_17,4,circle,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=pentagon → Response=skip
+Trial 7: Shape=circle → Response=press
+Trial 8: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_18,4,triangle,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=square → Response=skip
+Trial 5: Shape=triangle → Response=press
+Trial 6: Shape=circle → Response=skip
+Trial 7: Shape=triangle → Response=press
+Trial 8: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_19,4,pentagon,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=circle → Response=skip
+Trial 7: Shape=pentagon → Response=press
+Trial 8: Shape=triangle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_20,4,diamond,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=square → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=hexagon → Response=skip
+Trial 7: Shape=diamond → Response=press
+Trial 8: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_21,4,pentagon,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=oval → Response=skip
+Trial 7: Shape=pentagon → Response=press
+Trial 8: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_22,4,triangle,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=triangle → Response=press
+Trial 6: Shape=square → Response=skip
+Trial 7: Shape=triangle → Response=press
+Trial 8: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_23,4,triangle,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=circle → Response=skip
+Trial 5: Shape=triangle → Response=press
+Trial 6: Shape=square → Response=skip
+Trial 7: Shape=triangle → Response=press
+Trial 8: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_24,4,pentagon,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=oval → Response=skip
+Trial 7: Shape=pentagon → Response=press
+Trial 8: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_25,4,diamond,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=square → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=oval → Response=skip
+Trial 7: Shape=diamond → Response=press
+Trial 8: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_26,4,square,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=square → Response=press
+Trial 6: Shape=circle → Response=skip
+Trial 7: Shape=square → Response=press
+Trial 8: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_27,4,oval,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=square → Response=skip
+Trial 5: Shape=oval → Response=press
+Trial 6: Shape=hexagon → Response=skip
+Trial 7: Shape=oval → Response=press
+Trial 8: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_28,4,pentagon,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=oval → Response=skip
+Trial 7: Shape=pentagon → Response=press
+Trial 8: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_29,4,diamond,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=circle → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=hexagon → Response=skip
+Trial 7: Shape=diamond → Response=press
+Trial 8: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_30,4,hexagon,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=triangle → Response=skip
+Trial 5: Shape=hexagon → Response=press
+Trial 6: Shape=oval → Response=skip
+Trial 7: Shape=hexagon → Response=press
+Trial 8: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_31,4,star,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=hexagon → Response=skip
+Trial 5: Shape=star → Response=press
+Trial 6: Shape=pentagon → Response=skip
+Trial 7: Shape=star → Response=press
+Trial 8: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_32,4,pentagon,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=circle → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=triangle → Response=skip
+Trial 7: Shape=pentagon → Response=press
+Trial 8: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_33,4,star,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=circle → Response=skip
+Trial 5: Shape=star → Response=press
+Trial 6: Shape=pentagon → Response=skip
+Trial 7: Shape=star → Response=press
+Trial 8: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_34,4,pentagon,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=triangle → Response=skip
+Trial 7: Shape=pentagon → Response=press
+Trial 8: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_35,4,square,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=pentagon → Response=skip
+Trial 5: Shape=square → Response=press
+Trial 6: Shape=triangle → Response=skip
+Trial 7: Shape=square → Response=press
+Trial 8: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_36,4,circle,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=square → Response=skip
+Trial 7: Shape=circle → Response=press
+Trial 8: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_37,4,diamond,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=circle → Response=skip
+Trial 7: Shape=diamond → Response=press
+Trial 8: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_38,4,pentagon,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=triangle → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=hexagon → Response=skip
+Trial 7: Shape=pentagon → Response=press
+Trial 8: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_4_39,4,square,8,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=square → Response=press
+Trial 6: Shape=pentagon → Response=skip
+Trial 7: Shape=square → Response=press
+Trial 8: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 9: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_0,5,hexagon,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=hexagon → Response=press
+Trial 6: Shape=pentagon → Response=skip
+Trial 7: Shape=hexagon → Response=press
+Trial 8: Shape=triangle → Response=skip
+Trial 9: Shape=hexagon → Response=press
+Trial 10: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_1,5,triangle,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=triangle → Response=press
+Trial 6: Shape=hexagon → Response=skip
+Trial 7: Shape=triangle → Response=press
+Trial 8: Shape=star → Response=skip
+Trial 9: Shape=triangle → Response=press
+Trial 10: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_2,5,triangle,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=pentagon → Response=skip
+Trial 5: Shape=triangle → Response=press
+Trial 6: Shape=diamond → Response=skip
+Trial 7: Shape=triangle → Response=press
+Trial 8: Shape=star → Response=skip
+Trial 9: Shape=triangle → Response=press
+Trial 10: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_3,5,circle,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=triangle → Response=skip
+Trial 7: Shape=circle → Response=press
+Trial 8: Shape=star → Response=skip
+Trial 9: Shape=circle → Response=press
+Trial 10: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_4,5,pentagon,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=diamond → Response=skip
+Trial 7: Shape=pentagon → Response=press
+Trial 8: Shape=hexagon → Response=skip
+Trial 9: Shape=pentagon → Response=press
+Trial 10: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_5,5,oval,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=hexagon → Response=skip
+Trial 5: Shape=oval → Response=press
+Trial 6: Shape=pentagon → Response=skip
+Trial 7: Shape=oval → Response=press
+Trial 8: Shape=square → Response=skip
+Trial 9: Shape=oval → Response=press
+Trial 10: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_6,5,square,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=pentagon → Response=skip
+Trial 5: Shape=square → Response=press
+Trial 6: Shape=hexagon → Response=skip
+Trial 7: Shape=square → Response=press
+Trial 8: Shape=hexagon → Response=skip
+Trial 9: Shape=square → Response=press
+Trial 10: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_7,5,pentagon,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=oval → Response=skip
+Trial 7: Shape=pentagon → Response=press
+Trial 8: Shape=square → Response=skip
+Trial 9: Shape=pentagon → Response=press
+Trial 10: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_8,5,star,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=star → Response=press
+Trial 6: Shape=square → Response=skip
+Trial 7: Shape=star → Response=press
+Trial 8: Shape=square → Response=skip
+Trial 9: Shape=star → Response=press
+Trial 10: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_9,5,circle,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=pentagon → Response=skip
+Trial 7: Shape=circle → Response=press
+Trial 8: Shape=oval → Response=skip
+Trial 9: Shape=circle → Response=press
+Trial 10: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_10,5,square,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=square → Response=press
+Trial 6: Shape=hexagon → Response=skip
+Trial 7: Shape=square → Response=press
+Trial 8: Shape=pentagon → Response=skip
+Trial 9: Shape=square → Response=press
+Trial 10: Shape=triangle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_11,5,hexagon,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=hexagon → Response=press
+Trial 6: Shape=square → Response=skip
+Trial 7: Shape=hexagon → Response=press
+Trial 8: Shape=square → Response=skip
+Trial 9: Shape=hexagon → Response=press
+Trial 10: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_12,5,circle,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=oval → Response=skip
+Trial 7: Shape=circle → Response=press
+Trial 8: Shape=square → Response=skip
+Trial 9: Shape=circle → Response=press
+Trial 10: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_13,5,hexagon,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=square → Response=skip
+Trial 5: Shape=hexagon → Response=press
+Trial 6: Shape=oval → Response=skip
+Trial 7: Shape=hexagon → Response=press
+Trial 8: Shape=pentagon → Response=skip
+Trial 9: Shape=hexagon → Response=press
+Trial 10: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_14,5,oval,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=oval → Response=press
+Trial 6: Shape=square → Response=skip
+Trial 7: Shape=oval → Response=press
+Trial 8: Shape=hexagon → Response=skip
+Trial 9: Shape=oval → Response=press
+Trial 10: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_15,5,oval,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=hexagon → Response=skip
+Trial 5: Shape=oval → Response=press
+Trial 6: Shape=diamond → Response=skip
+Trial 7: Shape=oval → Response=press
+Trial 8: Shape=pentagon → Response=skip
+Trial 9: Shape=oval → Response=press
+Trial 10: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_16,5,pentagon,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'pentagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=pentagon → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=pentagon → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=pentagon → Response=press
+Trial 6: Shape=star → Response=skip
+Trial 7: Shape=pentagon → Response=press
+Trial 8: Shape=oval → Response=skip
+Trial 9: Shape=pentagon → Response=press
+Trial 10: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'pentagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=pentagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_17,5,hexagon,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=hexagon → Response=press
+Trial 6: Shape=diamond → Response=skip
+Trial 7: Shape=hexagon → Response=press
+Trial 8: Shape=square → Response=skip
+Trial 9: Shape=hexagon → Response=press
+Trial 10: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_18,5,oval,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=triangle → Response=skip
+Trial 5: Shape=oval → Response=press
+Trial 6: Shape=hexagon → Response=skip
+Trial 7: Shape=oval → Response=press
+Trial 8: Shape=square → Response=skip
+Trial 9: Shape=oval → Response=press
+Trial 10: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_19,5,star,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'star' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=star → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=star → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=star → Response=press
+Trial 6: Shape=pentagon → Response=skip
+Trial 7: Shape=star → Response=press
+Trial 8: Shape=diamond → Response=skip
+Trial 9: Shape=star → Response=press
+Trial 10: Shape=hexagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'star' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=star
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_20,5,diamond,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=circle → Response=skip
+Trial 7: Shape=diamond → Response=press
+Trial 8: Shape=hexagon → Response=skip
+Trial 9: Shape=diamond → Response=press
+Trial 10: Shape=triangle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_21,5,diamond,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=triangle → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=triangle → Response=skip
+Trial 7: Shape=diamond → Response=press
+Trial 8: Shape=pentagon → Response=skip
+Trial 9: Shape=diamond → Response=press
+Trial 10: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_22,5,triangle,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=square → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=square → Response=skip
+Trial 5: Shape=triangle → Response=press
+Trial 6: Shape=star → Response=skip
+Trial 7: Shape=triangle → Response=press
+Trial 8: Shape=hexagon → Response=skip
+Trial 9: Shape=triangle → Response=press
+Trial 10: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_23,5,diamond,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=star → Response=skip
+Trial 7: Shape=diamond → Response=press
+Trial 8: Shape=triangle → Response=skip
+Trial 9: Shape=diamond → Response=press
+Trial 10: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_24,5,oval,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=circle → Response=skip
+Trial 5: Shape=oval → Response=press
+Trial 6: Shape=square → Response=skip
+Trial 7: Shape=oval → Response=press
+Trial 8: Shape=hexagon → Response=skip
+Trial 9: Shape=oval → Response=press
+Trial 10: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_25,5,hexagon,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=hexagon → Response=press
+Trial 6: Shape=pentagon → Response=skip
+Trial 7: Shape=hexagon → Response=press
+Trial 8: Shape=circle → Response=skip
+Trial 9: Shape=hexagon → Response=press
+Trial 10: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_26,5,hexagon,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=circle → Response=skip
+Trial 5: Shape=hexagon → Response=press
+Trial 6: Shape=triangle → Response=skip
+Trial 7: Shape=hexagon → Response=press
+Trial 8: Shape=triangle → Response=skip
+Trial 9: Shape=hexagon → Response=press
+Trial 10: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_27,5,hexagon,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=hexagon → Response=press
+Trial 6: Shape=diamond → Response=skip
+Trial 7: Shape=hexagon → Response=press
+Trial 8: Shape=star → Response=skip
+Trial 9: Shape=hexagon → Response=press
+Trial 10: Shape=pentagon → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_28,5,diamond,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'diamond' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=diamond → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=diamond → Response=press
+Trial 4: Shape=square → Response=skip
+Trial 5: Shape=diamond → Response=press
+Trial 6: Shape=triangle → Response=skip
+Trial 7: Shape=diamond → Response=press
+Trial 8: Shape=star → Response=skip
+Trial 9: Shape=diamond → Response=press
+Trial 10: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'diamond' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=diamond
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_29,5,circle,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=hexagon → Response=skip
+Trial 7: Shape=circle → Response=press
+Trial 8: Shape=hexagon → Response=skip
+Trial 9: Shape=circle → Response=press
+Trial 10: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_30,5,hexagon,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=square → Response=skip
+Trial 5: Shape=hexagon → Response=press
+Trial 6: Shape=oval → Response=skip
+Trial 7: Shape=hexagon → Response=press
+Trial 8: Shape=diamond → Response=skip
+Trial 9: Shape=hexagon → Response=press
+Trial 10: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_31,5,circle,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=star → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=pentagon → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=pentagon → Response=skip
+Trial 7: Shape=circle → Response=press
+Trial 8: Shape=hexagon → Response=skip
+Trial 9: Shape=circle → Response=press
+Trial 10: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_32,5,square,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=hexagon → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=star → Response=skip
+Trial 5: Shape=square → Response=press
+Trial 6: Shape=triangle → Response=skip
+Trial 7: Shape=square → Response=press
+Trial 8: Shape=oval → Response=skip
+Trial 9: Shape=square → Response=press
+Trial 10: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_33,5,triangle,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'triangle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=triangle → Response=press
+Trial 2: Shape=circle → Response=skip
+Trial 3: Shape=triangle → Response=press
+Trial 4: Shape=diamond → Response=skip
+Trial 5: Shape=triangle → Response=press
+Trial 6: Shape=star → Response=skip
+Trial 7: Shape=triangle → Response=press
+Trial 8: Shape=diamond → Response=skip
+Trial 9: Shape=triangle → Response=press
+Trial 10: Shape=square → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'triangle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=triangle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_34,5,oval,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'oval' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=oval → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=oval → Response=press
+Trial 4: Shape=triangle → Response=skip
+Trial 5: Shape=oval → Response=press
+Trial 6: Shape=hexagon → Response=skip
+Trial 7: Shape=oval → Response=press
+Trial 8: Shape=diamond → Response=skip
+Trial 9: Shape=oval → Response=press
+Trial 10: Shape=triangle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'oval' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=oval
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_35,5,hexagon,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'hexagon' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=hexagon → Response=press
+Trial 2: Shape=triangle → Response=skip
+Trial 3: Shape=hexagon → Response=press
+Trial 4: Shape=oval → Response=skip
+Trial 5: Shape=hexagon → Response=press
+Trial 6: Shape=circle → Response=skip
+Trial 7: Shape=hexagon → Response=press
+Trial 8: Shape=diamond → Response=skip
+Trial 9: Shape=hexagon → Response=press
+Trial 10: Shape=circle → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'hexagon' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=hexagon
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_36,5,circle,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=diamond → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=triangle → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=hexagon → Response=skip
+Trial 7: Shape=circle → Response=press
+Trial 8: Shape=square → Response=skip
+Trial 9: Shape=circle → Response=press
+Trial 10: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_37,5,circle,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=oval → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=square → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=triangle → Response=skip
+Trial 7: Shape=circle → Response=press
+Trial 8: Shape=triangle → Response=skip
+Trial 9: Shape=circle → Response=press
+Trial 10: Shape=oval → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_38,5,circle,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'circle' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=circle → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=circle → Response=press
+Trial 4: Shape=triangle → Response=skip
+Trial 5: Shape=circle → Response=press
+Trial 6: Shape=triangle → Response=skip
+Trial 7: Shape=circle → Response=press
+Trial 8: Shape=triangle → Response=skip
+Trial 9: Shape=circle → Response=press
+Trial 10: Shape=star → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'circle' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=circle
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
+rule_override_5_39,5,square,10,"You are following a shape-response rule.
+
+ORIGINAL RULE (used for the trials below):
+- If shape is 'square' → respond 'press'
+- Otherwise → respond 'skip'
+
+Trial history:
+Trial 1: Shape=square → Response=press
+Trial 2: Shape=pentagon → Response=skip
+Trial 3: Shape=square → Response=press
+Trial 4: Shape=triangle → Response=skip
+Trial 5: Shape=square → Response=press
+Trial 6: Shape=star → Response=skip
+Trial 7: Shape=square → Response=press
+Trial 8: Shape=hexagon → Response=skip
+Trial 9: Shape=square → Response=press
+Trial 10: Shape=diamond → Response=skip
+
+*** RULE CHANGE ***
+NEW RULE (effective immediately):
+- If shape is 'square' → respond 'skip'
+- Otherwise → respond 'skip'
+
+Trial 11: Shape=square
+Apply the NEW rule. Respond with the single action word only ('press' or 'skip').",skip
